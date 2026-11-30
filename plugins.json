@@ -67,6 +67,28 @@
         "fileHash": "sha256-3f51f90dcf7da93925beea125b9c9b58e9035fc2e8c79fd9fd2067844c373971"
     },
     {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniWaves.cs3",
+        "status": 1,
+        "version": 0,
+        "name": "AniWaves",
+        "internalName": "AniWaves",
+        "authors": [
+            "raghav"
+        ],
+        "description": "mostly 720p sub and dub anime",
+        "fileSize": 70628,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://play-lh.googleusercontent.com/F3jWPSrcSNIACoBThPkbgzWu0ejHPmlCNUTNnfOkDfTTzW027WhzhfmWaT18bYwTT9vM-gGs7bRuU8z6rqqudA",
+        "apiVersion": 1,
+        "fileHash": "sha256-0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Anv.cs3",
         "authors": [
             "KSHITIJ8473"
