@@ -280,6 +280,27 @@
         "name": "HiAnime"
     },
     {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4uR.cs3",
+        "status": 1,
+        "version": 0,
+        "name": "HDhub4uR",
+        "internalName": "HDhub4uR",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "movies and series in hindi and english",
+        "fileSize": 93527,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://hdhub4u.hot/hdhub4ulogo.webp",
+        "apiVersion": 1,
+        "fileHash": "sha256-0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
         "authors": [
             "NivinCNC"
         ],
