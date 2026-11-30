@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 93527,
+        "fileSize": 75471,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://hdhub4u.hot/hdhub4ulogo.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-0000000000000000000000000000000000000000000000000000000000000000"
+        "fileHash": "sha256-5f61f3a1a1f7b594df4aa5b1085f9775bd1376e27da7795dce64c4b14a78b327"
     },
     {
         "authors": [
@@ -519,14 +519,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/JustPlay.cs3",
         "status": 1,
-        "version": 56,
+        "version": 57,
         "name": "JustPlay",
         "internalName": "JustPlay",
         "authors": [
             "KSHITIJ8473"
         ],
         "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-        "fileSize": 680333,
+        "fileSize": 670052,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -535,7 +535,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-826779adbab5af380561c36ad16fe39c0eae6f7e225309aa16da509381b147ac"
+        "fileHash": "sha256-ab71074607ae5f038d826acec875a8cb600c0ee69f479dfdec7859045ceaeb7f"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
