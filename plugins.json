@@ -519,5 +519,26 @@
             "AnimeMovie"
         ],
         "apiVersion": 1
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/VegaMovies.cs3",
+        "status": 1,
+        "version": 0,
+        "name": "VegaMovies",
+        "internalName": "VegaMovies",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Movies and series from Vegamovies and Rogmovies in one place",
+        "fileSize": 93056,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
+        "apiVersion": 1,
+        "fileHash": "sha256-0000000000000000000000000000000000000000000000000000000000000000"
     }
 ]
