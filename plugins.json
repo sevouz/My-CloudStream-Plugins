@@ -389,14 +389,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Multimovies.cs3",
         "status": 1,
-        "version": 0,
+        "version": 15,
         "name": "Multimovies",
         "internalName": "Multimovies",
         "authors": [
             "raghav,phisher,csksy"
         ],
         "description": "Multimovies - Movies, TV Shows & Anime",
-        "fileSize": 150596,
+        "fileSize": 134459,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -406,7 +406,7 @@
         ],
         "iconUrl": "https://m1.multimovies.courses/assets/img/logo.png",
         "apiVersion": 1,
-        "fileHash": "sha256-0000000000000000000000000000000000000000000000000000000000000000"
+        "fileHash": "sha256-646450947283c3b56b480ec12b81fd2e3aa3f38fc321b3897d452fe0c14637ce"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MultiMoviesProvider.cs3",
