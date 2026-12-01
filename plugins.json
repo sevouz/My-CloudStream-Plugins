@@ -240,13 +240,13 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4u.cs3",
         "status": 1,
-        "version": 58,
+        "version": 59,
         "name": "HDhub4u",
         "internalName": "HDhub4u",
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 155632,
+        "fileSize": 160521,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -256,7 +256,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/HDHUB.png",
         "apiVersion": 1,
-        "fileHash": "sha256-2652fe65a13e33e335377572daaf932ae22cff7bbfe4b41c2316788cffac324c"
+        "fileHash": "sha256-89b214b8ff8e905665bb24b9c7c70f6b0fc8262b6cfc36ab145d63049f48f8e7"
     },
     {
         "apiVersion": 1,
@@ -454,14 +454,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MultiMoviesProvider.cs3",
         "status": 1,
-        "version": 56,
+        "version": 57,
         "name": "MultiMoviesProvider",
         "internalName": "MultiMoviesProvider",
         "authors": [
             "Phisher98"
         ],
         "description": "Indian Multi-language HD Provider",
-        "fileSize": 184744,
+        "fileSize": 190581,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -471,7 +471,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/MultiMoviesProvider/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-16dbd7ac7856c7531bf56d1b3b3f66dcff01dbec51bea117fb49ef4d6d91b21d"
+        "fileHash": "sha256-2e40de63ed8ad679ff95eed2fd00fcba805f82d8cf1b1c7aba52ac1cbfe3cf05"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Play4u.cs3",
@@ -541,16 +541,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 718,
+        "version": 719,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2251055,
+        "fileSize": 2304226,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-31ce3b250eed492cd6ea00b941dcc7971353d1bc9ab4e550025911098627980c",
+        "fileHash": "sha256-0084531cd1ba876420748571fe41d201b64253f96b3165a894bc2f98c610c4ed",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
