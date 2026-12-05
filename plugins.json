@@ -45,14 +45,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniVortex.cs3",
         "status": 1,
-        "version": 17,
+        "version": 18,
         "name": "AniVortex",
         "internalName": "AniVortex",
         "authors": [
             "Phisher98"
         ],
         "description": "AniVortex \u2014 Anime, movies & TV series streaming",
-        "fileSize": 245567,
+        "fileSize": 244158,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -64,7 +64,7 @@
         ],
         "iconUrl": "https://anivortex.in/images/anivortex_logo_transparent.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-ebabf61b327d00a6f0e2b7c837c7e59c67afcd3618fa8636bb9884290a1da699"
+        "fileHash": "sha256-635bf33971d7e3971dce430c2b7f96e90b9630c12e5502ae9d8f1884c23952af"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniWaves.cs3",
@@ -240,13 +240,13 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4u.cs3",
         "status": 1,
-        "version": 60,
+        "version": 61,
         "name": "HDhub4u",
         "internalName": "HDhub4u",
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 162304,
+        "fileSize": 160529,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -256,11 +256,11 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/HDHUB.png",
         "apiVersion": 1,
-        "fileHash": "sha256-4310194b28e57e33984369b2f7abac50244ba8f1e5ad169c94aa67d39384eb23"
+        "fileHash": "sha256-29cee0240b53eb0e0050bfdc1c39175ea507d6cb67397045a28c8e36e0087628"
     },
     {
         "apiVersion": 1,
-        "fileHash": "sha256-72cccfed9db7a824ab1f734aecec8562e8733040c57997e02171e0f53eac9f33",
+        "fileHash": "sha256-85aa9a64c27651f2aa8bb1af65e6fad7c97a4389fa222bcad07f37d445ece771",
         "status": 1,
         "tvTypes": [
             "Anime",
@@ -273,10 +273,10 @@
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "description": null,
-        "version": 3,
+        "version": 4,
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiAnime.cs3",
         "internalName": "HiAnime",
-        "fileSize": 128698,
+        "fileSize": 126950,
         "name": "HiAnime"
     },
     {
@@ -371,12 +371,12 @@
         "internalName": "MovieBoxProviderPH",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderPH.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 273073,
+        "fileSize": 271311,
         "authors": [
             "Phisher98"
         ],
-        "version": 46,
-        "fileHash": "sha256-01b981228e63d630619959c4a700927613057d65f80ae4de114bf8ffe08cda5a",
+        "version": 47,
+        "fileHash": "sha256-dc9fdde12926f18a470e1fef8cc1cb0e452de4c1f2434497a24ca7ffd87a8aef",
         "status": 1,
         "language": "en",
         "name": "MovieBoxPH",
@@ -541,16 +541,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 723,
+        "version": 729,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2360314,
+        "fileSize": 2409131,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-300aff0bd4cdf2a394dbead4ea890bdd54b9865c51c496569b41001174bd7653",
+        "fileHash": "sha256-e420359c4409adcee7e60f3cf76684a3bd5e00439e9ea4473dc8cb6928bd89fa",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
