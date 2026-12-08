@@ -177,10 +177,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/master/Logos/mirrorverse.png",
-        "fileHash": "sha256-5ebd36bb0fe72b464595e641cd6605f1dc41800839ad07ad0206b83b45d25ea7",
+        "fileHash": "sha256-be131b46a195b0678991306fd0248a7b316f37062fe7b57e93ec34661fb52e80",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 83887,
+        "fileSize": 86512,
         "status": 1,
         "language": "ta",
         "authors": [
@@ -190,7 +190,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 116,
+        "version": 117,
         "internalName": "CNC Verse",
         "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CNC Verse.cs3",
@@ -198,10 +198,10 @@
     },
     {
         "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse%20Mobile/logo.jpeg",
-        "fileHash": "sha256-91768b34c7b0cd680b6250273072772a4e6133f5b193ca25bc82b4a71ea2c7d6",
+        "fileHash": "sha256-45d2ceb35da8a1357a787774360e314604256f510a7d2ea9cfd90009aaec048f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 89995,
+        "fileSize": 92398,
         "status": 1,
         "language": "ta",
         "authors": [
@@ -211,7 +211,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 14,
+        "version": 15,
         "internalName": "CNC Verse Mobile",
         "description": "NetMirror Mobile API",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CNC Verse Mobile.cs3",
