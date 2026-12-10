@@ -45,14 +45,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniVortex.cs3",
         "status": 1,
-        "version": 19,
+        "version": 20,
         "name": "AniVortex",
         "internalName": "AniVortex",
         "authors": [
             "Phisher98"
         ],
         "description": "AniVortex \u2014 Anime, movies & TV series streaming",
-        "fileSize": 319751,
+        "fileSize": 345628,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -64,7 +64,7 @@
         ],
         "iconUrl": "https://anivortex.in/images/anivortex_logo_transparent.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-d3fc157074b98491e0252025fc29ff2dfade2459a9bdcd05c4a3104a2fe6a054"
+        "fileHash": "sha256-c8b418c01e50dbe871d7144d54ae8364fd5ceeb6661af61362b179f6fc74e678"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniWaves.cs3",
@@ -371,12 +371,12 @@
         "internalName": "MovieBoxProviderPH",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderPH.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 347622,
+        "fileSize": 373891,
         "authors": [
             "Phisher98"
         ],
-        "version": 48,
-        "fileHash": "sha256-4829f740f2972af4ced807b3eeec0172d6371f0cb8054ece640273c4ab7fd98b",
+        "version": 49,
+        "fileHash": "sha256-b50ceec55b9f76da77844006546c66494f1df98eff16b01c826838d0a0aabf00",
         "status": 1,
         "language": "en",
         "name": "MovieBoxPH",
@@ -541,16 +541,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 743,
+        "version": 744,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2539859,
+        "fileSize": 2555274,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-4d874f9678b07b309cb155fb971b4d32e857491734bfd4fdb27eece9a09a9854",
+        "fileHash": "sha256-d46eaf1d14fa6e8328bdf59c19f16ea55114f9cda216726e84fe5c589286d1aa",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
