@@ -525,12 +525,12 @@
         "internalName": "Reanime",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Reanime.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 220470,
+        "fileSize": 254789,
         "authors": [
             "Phisher98"
         ],
-        "version": 5,
-        "fileHash": "sha256-0e2ac8f60fa87066114e406fcdf2789d9bb0f3e2e8797378e20c45540204d856",
+        "version": 6,
+        "fileHash": "sha256-41a69867394731ae99c5eb675daae3e3314ac684010231ade71a1d7aa50b5089",
         "status": 1,
         "language": "en",
         "name": "Reanime",
@@ -562,16 +562,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 745,
+        "version": 746,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2462816,
+        "fileSize": 2470436,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-2e20f21407aab5c518ec701ad23fc7afa5838fac5e31bbea56dce6d9697e284a",
+        "fileHash": "sha256-8d86f069eb933ad61dbc8abf606f6e2d6e3337f77bbdff65f19adc8a3b8ebb81",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
