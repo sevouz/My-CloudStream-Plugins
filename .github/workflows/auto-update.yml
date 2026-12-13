@@ -93,7 +93,6 @@ jobs:
           JIOTVPLUS_VER=$(jq -r '.[] | select(.internalName=="JioTVPlusProvider") | .version' /tmp/upstream_plugins.json)
           
           # Extract versions for phisher98 plugins
-          ANIKOTO_VER=$(jq -r '.[] | select(.internalName=="AniKoto") | .version' /tmp/phisher_plugins.json)
           ANIPM_VER=$(jq -r '.[] | select(.internalName=="AniPm") | .version' /tmp/phisher_plugins.json)
           HIANIME_VER=$(jq -r '.[] | select(.internalName=="HiAnime") | .version' /tmp/phisher_plugins.json)
           STREAMPLAY_VER=$(jq -r '.[] | select(.internalName=="StreamPlay") | .version' /tmp/phisher_plugins.json)
@@ -124,7 +123,6 @@ jobs:
           MY_CNCVERSE_MOB_VER=$(jq -r '.[] | select(.internalName=="CNC Verse Mobile") | .version' plugins.json)
           MY_MOVIEBOX_VER=$(jq -r '.[] | select(.internalName=="MovieBoxProvider") | .version' plugins.json)
           MY_MOVIEBOXIN_VER=$(jq -r '.[] | select(.internalName=="MovieBoxProviderIN") | .version' plugins.json)
-          MY_ANIKOTO_VER=$(jq -r '.[] | select(.internalName=="AniKoto") | .version' plugins.json)
           MY_ANIPM_VER=$(jq -r '.[] | select(.internalName=="AniPm") | .version' plugins.json)
           MY_HIANIME_VER=$(jq -r '.[] | select(.internalName=="HiAnime") | .version' plugins.json)
           MY_STREAMPLAY_VER=$(jq -r '.[] | select(.internalName=="StreamPlay") | .version' plugins.json)
@@ -149,8 +147,8 @@ jobs:
           MY_CINETV_VER=$(jq -r '.[] | select(.internalName=="CineTvProvider") | .version' plugins.json)
           MY_JIOTVPLUS_VER=$(jq -r '.[] | select(.internalName=="JioTVPlusProvider") | .version' plugins.json)
           
-          echo "Upstream  | CastleTV=$CASTLE_VER | CNCVerse=$CNCVERSE_VER | CNCVerseMob=$CNCVERSE_MOB_VER | MovieBox=$MOVIEBOX_VER | MovieBoxIN=$MOVIEBOXIN_VER | EasyPlay=$EASYPLAY_VER | ClownIPTV=$CLOWNIPTV_VER | CineTv=$CINETV_VER | JioTVPlus=$JIOTVPLUS_VER | AniKoto=$ANIKOTO_VER | AniPm=$ANIPM_VER | HiAnime=$HIANIME_VER | StreamPlay=$STREAMPLAY_VER | Reanime=$REANIME_VER | MovieBoxPH=$MOVIEBOXPH_VER | AniVortex=$ANIVORTEX_VER | MultiMovies=$MULTIMOVIES_VER | HDhub4u=$HDHUB4U_VER | CineStream=$CINESTREAM_VER | MoviesDrive=$MOVIESDRIVE_VER | Play4u=$PLAY4U_VER | Movy=$MOVY_VER | Anv=$ANV_VER | JustPlay=$JUSTPLAY_VER | MultimoviesRaghav=$MULTIMOVIES_RAGHAV_VER | VegaMovies=$VEGAMOVIES_VER | AniWaves=$ANIWAVES_VER | HDhub4uR=$HDHUB4UR_VER | HiCine=$HICINE_VER"
-          echo "Current   | CastleTV=$MY_CASTLE_VER | CNCVerse=$MY_CNCVERSE_VER | CNCVerseMob=$MY_CNCVERSE_MOB_VER | MovieBox=$MY_MOVIEBOX_VER | MovieBoxIN=$MY_MOVIEBOXIN_VER | EasyPlay=$MY_EASYPLAY_VER | ClownIPTV=$MY_CLOWNIPTV_VER | CineTv=$MY_CINETV_VER | JioTVPlus=$MY_JIOTVPLUS_VER | AniKoto=$MY_ANIKOTO_VER | AniPm=$MY_ANIPM_VER | HiAnime=$MY_HIANIME_VER | StreamPlay=$MY_STREAMPLAY_VER | Reanime=$MY_REANIME_VER | MovieBoxPH=$MY_MOVIEBOXPH_VER | AniVortex=$MY_ANIVORTEX_VER | MultiMovies=$MY_MULTIMOVIES_VER | HDhub4u=$MY_HDHUB4U_VER | CineStream=$MY_CINESTREAM_VER | MoviesDrive=$MY_MOVIESDRIVE_VER | Play4u=$MY_PLAY4U_VER | Movy=$MY_MOVY_VER | Anv=$MY_ANV_VER | JustPlay=$MY_JUSTPLAY_VER | MultimoviesRaghav=$MY_MULTIMOVIES_RAGHAV_VER | VegaMovies=$MY_VEGAMOVIES_VER | AniWaves=$MY_ANIWAVES_VER | HDhub4uR=$MY_HDHUB4UR_VER | HiCine=$MY_HICINE_VER"
+          echo "Upstream  | CastleTV=$CASTLE_VER | CNCVerse=$CNCVERSE_VER | CNCVerseMob=$CNCVERSE_MOB_VER | MovieBox=$MOVIEBOX_VER | MovieBoxIN=$MOVIEBOXIN_VER | EasyPlay=$EASYPLAY_VER | ClownIPTV=$CLOWNIPTV_VER | CineTv=$CINETV_VER | JioTVPlus=$JIOTVPLUS_VER | AniPm=$ANIPM_VER | HiAnime=$HIANIME_VER | StreamPlay=$STREAMPLAY_VER | Reanime=$REANIME_VER | MovieBoxPH=$MOVIEBOXPH_VER | AniVortex=$ANIVORTEX_VER | MultiMovies=$MULTIMOVIES_VER | HDhub4u=$HDHUB4U_VER | CineStream=$CINESTREAM_VER | MoviesDrive=$MOVIESDRIVE_VER | Play4u=$PLAY4U_VER | Movy=$MOVY_VER | Anv=$ANV_VER | JustPlay=$JUSTPLAY_VER | MultimoviesRaghav=$MULTIMOVIES_RAGHAV_VER | VegaMovies=$VEGAMOVIES_VER | AniWaves=$ANIWAVES_VER | HDhub4uR=$HDHUB4UR_VER | HiCine=$HICINE_VER"
+          echo "Current   | CastleTV=$MY_CASTLE_VER | CNCVerse=$MY_CNCVERSE_VER | CNCVerseMob=$MY_CNCVERSE_MOB_VER | MovieBox=$MY_MOVIEBOX_VER | MovieBoxIN=$MY_MOVIEBOXIN_VER | EasyPlay=$MY_EASYPLAY_VER | ClownIPTV=$MY_CLOWNIPTV_VER | CineTv=$MY_CINETV_VER | JioTVPlus=$MY_JIOTVPLUS_VER | AniPm=$MY_ANIPM_VER | HiAnime=$MY_HIANIME_VER | StreamPlay=$MY_STREAMPLAY_VER | Reanime=$MY_REANIME_VER | MovieBoxPH=$MY_MOVIEBOXPH_VER | AniVortex=$MY_ANIVORTEX_VER | MultiMovies=$MY_MULTIMOVIES_VER | HDhub4u=$MY_HDHUB4U_VER | CineStream=$MY_CINESTREAM_VER | MoviesDrive=$MY_MOVIESDRIVE_VER | Play4u=$MY_PLAY4U_VER | Movy=$MY_MOVY_VER | Anv=$MY_ANV_VER | JustPlay=$MY_JUSTPLAY_VER | MultimoviesRaghav=$MY_MULTIMOVIES_RAGHAV_VER | VegaMovies=$MY_VEGAMOVIES_VER | AniWaves=$MY_ANIWAVES_VER | HDhub4uR=$MY_HDHUB4UR_VER | HiCine=$MY_HICINE_VER"
           
           # Determine which need updating
           NEEDS_UPDATE=false
@@ -163,7 +161,6 @@ jobs:
           [ "$CLOWNIPTV_VER" != "$MY_CLOWNIPTV_VER" ] && NEEDS_UPDATE=true && echo "ClownIPTVProvider needs update: $MY_CLOWNIPTV_VER -> $CLOWNIPTV_VER"
           [ "$CINETV_VER" != "$MY_CINETV_VER" ] && NEEDS_UPDATE=true && echo "CineTvProvider needs update: $MY_CINETV_VER -> $CINETV_VER"
           [ "$JIOTVPLUS_VER" != "$MY_JIOTVPLUS_VER" ] && NEEDS_UPDATE=true && echo "JioTVPlusProvider needs update: $MY_JIOTVPLUS_VER -> $JIOTVPLUS_VER"
-          [ "$ANIKOTO_VER" != "$MY_ANIKOTO_VER" ] && NEEDS_UPDATE=true && echo "AniKoto needs update: $MY_ANIKOTO_VER -> $ANIKOTO_VER"
           [ "$ANIPM_VER" != "$MY_ANIPM_VER" ] && NEEDS_UPDATE=true && echo "AniPm needs update: $MY_ANIPM_VER -> $ANIPM_VER"
           [ "$HIANIME_VER" != "$MY_HIANIME_VER" ] && NEEDS_UPDATE=true && echo "HiAnime needs update: $MY_HIANIME_VER -> $HIANIME_VER"
           [ "$STREAMPLAY_VER" != "$MY_STREAMPLAY_VER" ] && NEEDS_UPDATE=true && echo "StreamPlay needs update: $MY_STREAMPLAY_VER -> $STREAMPLAY_VER"
@@ -193,7 +190,6 @@ jobs:
           echo "clowniptv_ver=$CLOWNIPTV_VER" >> $GITHUB_OUTPUT
           echo "cinetv_ver=$CINETV_VER" >> $GITHUB_OUTPUT
           echo "jiotvplus_ver=$JIOTVPLUS_VER" >> $GITHUB_OUTPUT
-          echo "anikoto_ver=$ANIKOTO_VER" >> $GITHUB_OUTPUT
           echo "anipm_ver=$ANIPM_VER" >> $GITHUB_OUTPUT
           echo "hianime_ver=$HIANIME_VER" >> $GITHUB_OUTPUT
           echo "streamplay_ver=$STREAMPLAY_VER" >> $GITHUB_OUTPUT
@@ -222,7 +218,6 @@ jobs:
           echo "my_clowniptv_ver=$MY_CLOWNIPTV_VER" >> $GITHUB_OUTPUT
           echo "my_cinetv_ver=$MY_CINETV_VER" >> $GITHUB_OUTPUT
           echo "my_jiotvplus_ver=$MY_JIOTVPLUS_VER" >> $GITHUB_OUTPUT
-          echo "my_anikoto_ver=$MY_ANIKOTO_VER" >> $GITHUB_OUTPUT
           echo "my_anipm_ver=$MY_ANIPM_VER" >> $GITHUB_OUTPUT
           echo "my_hianime_ver=$MY_HIANIME_VER" >> $GITHUB_OUTPUT
           echo "my_streamplay_ver=$MY_STREAMPLAY_VER" >> $GITHUB_OUTPUT
@@ -324,12 +319,6 @@ jobs:
           MY_JIOTVPLUS_VER="${{ steps.fetch_versions.outputs.my_jiotvplus_ver }}"
           if [ "$JIOTVPLUS_VER" != "$MY_JIOTVPLUS_VER" ]; then
             download_with_retry "$BASE_URL/JioTVPlusProvider.cs3" "JioTVPlusProvider.cs3"
-          fi
-          
-          ANIKOTO_VER="${{ steps.fetch_versions.outputs.anikoto_ver }}"
-          MY_ANIKOTO_VER="${{ steps.fetch_versions.outputs.my_anikoto_ver }}"
-          if [ "$ANIKOTO_VER" != "$MY_ANIKOTO_VER" ]; then
-            download_with_retry "$PHISHER_URL/AniKoto.cs3" "AniKoto.cs3"
           fi
           
           ANIPM_VER="${{ steps.fetch_versions.outputs.anipm_ver }}"
@@ -879,13 +868,7 @@ jobs:
             echo "  ✅ ULTIMATE patching complete: $CS3"
           }
           
-          # Patch AniKoto if updated
-          ANIKOTO_VER="${{ steps.fetch_versions.outputs.anikoto_ver }}"
-          MY_ANIKOTO_VER="${{ steps.fetch_versions.outputs.my_anikoto_ver }}"
-          if [ "$ANIKOTO_VER" != "$MY_ANIKOTO_VER" ]; then
-            patch_phisher_plugin "AniKoto.cs3"
-          fi
-          
+          # Patch AniPm if updated
           ANIPM_VER="${{ steps.fetch_versions.outputs.anipm_ver }}"
           MY_ANIPM_VER="${{ steps.fetch_versions.outputs.my_anipm_ver }}"
           if [ "$ANIPM_VER" != "$MY_ANIPM_VER" ]; then
@@ -1039,7 +1022,7 @@ jobs:
           csx_map = {p["internalName"]: p for p in csx}
           raghav_map = {p["internalName"]: p for p in raghav}
           cnc_plugins = ["CastleTvProvider", "CNC Verse", "CNC Verse Mobile", "MovieBoxProvider", "MovieBoxProviderIN", "EasyPlayProvider", "ClownIPTVProvider", "CineTvProvider", "JioTVPlusProvider"]
-          phisher_plugins = ["AniKoto", "AniPm", "HiAnime", "StreamPlay", "Reanime", "MovieBoxProviderPH", "AniVortex", "MultiMoviesProvider", "HDhub4u"]
+          phisher_plugins = ["AniPm", "HiAnime", "StreamPlay", "Reanime", "MovieBoxProviderPH", "AniVortex", "MultiMoviesProvider", "HDhub4u"]
           raghav_plugins = ["Play4u", "Movy", "Anv", "JustPlay", "Multimovies", "VegaMovies", "AniWaves", "HDhub4uR"]
           csx_plugins = ["CineStream", "MoviesDrive"]
           for plugin in plugins:
