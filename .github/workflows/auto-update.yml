@@ -122,6 +122,7 @@ jobs:
           
           # Extract version for Eclipsia plugin
           NETMIRROR_VER=$(jq -r '.[] | select(.internalName=="NetMirror") | .version' /tmp/eclipsia_plugins.json)
+          ECLIPSIA_VER=$(jq -r '.[] | select(.internalName=="Eclipsia") | .version' /tmp/eclipsia_plugins.json)
           
           # Get current versions from our plugins.json
           MY_CASTLE_VER=$(jq -r '.[] | select(.internalName=="CastleTvProvider") | .version' plugins.json)
@@ -149,13 +150,14 @@ jobs:
           MY_HDHUB4UR_VER=$(jq -r '.[] | select(.internalName=="HDhub4uR") | .version' plugins.json)
           MY_HICINE_VER=$(jq -r '.[] | select(.internalName=="HiCine") | .version' plugins.json)
           MY_NETMIRROR_VER=$(jq -r '.[] | select(.internalName=="NetMirror") | .version' plugins.json)
+          MY_ECLIPSIA_VER=$(jq -r '.[] | select(.internalName=="Eclipsia") | .version' plugins.json)
           MY_EASYPLAY_VER=$(jq -r '.[] | select(.internalName=="EasyPlayProvider") | .version' plugins.json)
           MY_CLOWNIPTV_VER=$(jq -r '.[] | select(.internalName=="ClownIPTVProvider") | .version' plugins.json)
           MY_CINETV_VER=$(jq -r '.[] | select(.internalName=="CineTvProvider") | .version' plugins.json)
           MY_JIOTVPLUS_VER=$(jq -r '.[] | select(.internalName=="JioTVPlusProvider") | .version' plugins.json)
           
-          echo "Upstream  | CastleTV=$CASTLE_VER | CNCVerse=$CNCVERSE_VER | CNCVerseMob=$CNCVERSE_MOB_VER | MovieBox=$MOVIEBOX_VER | MovieBoxIN=$MOVIEBOXIN_VER | EasyPlay=$EASYPLAY_VER | ClownIPTV=$CLOWNIPTV_VER | CineTv=$CINETV_VER | JioTVPlus=$JIOTVPLUS_VER | AniPm=$ANIPM_VER | HiAnime=$HIANIME_VER | StreamPlay=$STREAMPLAY_VER | Reanime=$REANIME_VER | MovieBoxPH=$MOVIEBOXPH_VER | AniVortex=$ANIVORTEX_VER | MultiMovies=$MULTIMOVIES_VER | HDhub4u=$HDHUB4U_VER | CineStream=$CINESTREAM_VER | MoviesDrive=$MOVIESDRIVE_VER | Play4u=$PLAY4U_VER | Movy=$MOVY_VER | Anv=$ANV_VER | JustPlay=$JUSTPLAY_VER | MultimoviesRaghav=$MULTIMOVIES_RAGHAV_VER | VegaMovies=$VEGAMOVIES_VER | AniWaves=$ANIWAVES_VER | HDhub4uR=$HDHUB4UR_VER | HiCine=$HICINE_VER | NetMirror=$NETMIRROR_VER"
-          echo "Current   | CastleTV=$MY_CASTLE_VER | CNCVerse=$MY_CNCVERSE_VER | CNCVerseMob=$MY_CNCVERSE_MOB_VER | MovieBox=$MY_MOVIEBOX_VER | MovieBoxIN=$MY_MOVIEBOXIN_VER | EasyPlay=$MY_EASYPLAY_VER | ClownIPTV=$MY_CLOWNIPTV_VER | CineTv=$MY_CINETV_VER | JioTVPlus=$MY_JIOTVPLUS_VER | AniPm=$MY_ANIPM_VER | HiAnime=$MY_HIANIME_VER | StreamPlay=$MY_STREAMPLAY_VER | Reanime=$MY_REANIME_VER | MovieBoxPH=$MY_MOVIEBOXPH_VER | AniVortex=$MY_ANIVORTEX_VER | MultiMovies=$MY_MULTIMOVIES_VER | HDhub4u=$MY_HDHUB4U_VER | CineStream=$MY_CINESTREAM_VER | MoviesDrive=$MY_MOVIESDRIVE_VER | Play4u=$MY_PLAY4U_VER | Movy=$MY_MOVY_VER | Anv=$MY_ANV_VER | JustPlay=$MY_JUSTPLAY_VER | MultimoviesRaghav=$MY_MULTIMOVIES_RAGHAV_VER | VegaMovies=$MY_VEGAMOVIES_VER | AniWaves=$MY_ANIWAVES_VER | HDhub4uR=$MY_HDHUB4UR_VER | HiCine=$MY_HICINE_VER | NetMirror=$MY_NETMIRROR_VER"
+          echo "Upstream  | CastleTV=$CASTLE_VER | CNCVerse=$CNCVERSE_VER | CNCVerseMob=$CNCVERSE_MOB_VER | MovieBox=$MOVIEBOX_VER | MovieBoxIN=$MOVIEBOXIN_VER | EasyPlay=$EASYPLAY_VER | ClownIPTV=$CLOWNIPTV_VER | CineTv=$CINETV_VER | JioTVPlus=$JIOTVPLUS_VER | AniPm=$ANIPM_VER | HiAnime=$HIANIME_VER | StreamPlay=$STREAMPLAY_VER | Reanime=$REANIME_VER | MovieBoxPH=$MOVIEBOXPH_VER | AniVortex=$ANIVORTEX_VER | MultiMovies=$MULTIMOVIES_VER | HDhub4u=$HDHUB4U_VER | CineStream=$CINESTREAM_VER | MoviesDrive=$MOVIESDRIVE_VER | Play4u=$PLAY4U_VER | Movy=$MOVY_VER | Anv=$ANV_VER | JustPlay=$JUSTPLAY_VER | MultimoviesRaghav=$MULTIMOVIES_RAGHAV_VER | VegaMovies=$VEGAMOVIES_VER | AniWaves=$ANIWAVES_VER | HDhub4uR=$HDHUB4UR_VER | HiCine=$HICINE_VER | NetMirror=$NETMIRROR_VER | Eclipsia=$ECLIPSIA_VER"
+          echo "Current   | CastleTV=$MY_CASTLE_VER | CNCVerse=$MY_CNCVERSE_VER | CNCVerseMob=$MY_CNCVERSE_MOB_VER | MovieBox=$MY_MOVIEBOX_VER | MovieBoxIN=$MY_MOVIEBOXIN_VER | EasyPlay=$MY_EASYPLAY_VER | ClownIPTV=$MY_CLOWNIPTV_VER | CineTv=$MY_CINETV_VER | JioTVPlus=$MY_JIOTVPLUS_VER | AniPm=$MY_ANIPM_VER | HiAnime=$MY_HIANIME_VER | StreamPlay=$MY_STREAMPLAY_VER | Reanime=$MY_REANIME_VER | MovieBoxPH=$MY_MOVIEBOXPH_VER | AniVortex=$MY_ANIVORTEX_VER | MultiMovies=$MY_MULTIMOVIES_VER | HDhub4u=$MY_HDHUB4U_VER | CineStream=$MY_CINESTREAM_VER | MoviesDrive=$MY_MOVIESDRIVE_VER | Play4u=$MY_PLAY4U_VER | Movy=$MY_MOVY_VER | Anv=$MY_ANV_VER | JustPlay=$MY_JUSTPLAY_VER | MultimoviesRaghav=$MY_MULTIMOVIES_RAGHAV_VER | VegaMovies=$MY_VEGAMOVIES_VER | AniWaves=$MY_ANIWAVES_VER | HDhub4uR=$MY_HDHUB4UR_VER | HiCine=$MY_HICINE_VER | NetMirror=$MY_NETMIRROR_VER | Eclipsia=$MY_ECLIPSIA_VER"
           
           # Determine which need updating
           NEEDS_UPDATE=false
@@ -188,6 +190,7 @@ jobs:
           [ "$HDHUB4UR_VER" != "$MY_HDHUB4UR_VER" ] && NEEDS_UPDATE=true && echo "HDhub4uR needs update: $MY_HDHUB4UR_VER -> $HDHUB4UR_VER"
           [ "$HICINE_VER" != "$MY_HICINE_VER" ] && NEEDS_UPDATE=true && echo "HiCine needs update: $MY_HICINE_VER -> $HICINE_VER"
           [ "$NETMIRROR_VER" != "$MY_NETMIRROR_VER" ] && NEEDS_UPDATE=true && echo "NetMirror needs update: $MY_NETMIRROR_VER -> $NETMIRROR_VER"
+          [ "$ECLIPSIA_VER" != "$MY_ECLIPSIA_VER" ] && NEEDS_UPDATE=true && echo "Eclipsia needs update: $MY_ECLIPSIA_VER -> $ECLIPSIA_VER"
           echo "needs_update=$NEEDS_UPDATE" >> $GITHUB_OUTPUT
           echo "castle_ver=$CASTLE_VER" >> $GITHUB_OUTPUT
           echo "cncverse_ver=$CNCVERSE_VER" >> $GITHUB_OUTPUT
@@ -218,6 +221,7 @@ jobs:
           echo "hdhub4ur_ver=$HDHUB4UR_VER" >> $GITHUB_OUTPUT
           echo "hicine_ver=$HICINE_VER" >> $GITHUB_OUTPUT
           echo "netmirror_ver=$NETMIRROR_VER" >> $GITHUB_OUTPUT
+          echo "eclipsia_ver=$ECLIPSIA_VER" >> $GITHUB_OUTPUT
           echo "my_castle_ver=$MY_CASTLE_VER" >> $GITHUB_OUTPUT
           echo "my_cncverse_ver=$MY_CNCVERSE_VER" >> $GITHUB_OUTPUT
           echo "my_cncverse_mob_ver=$MY_CNCVERSE_MOB_VER" >> $GITHUB_OUTPUT
@@ -247,6 +251,7 @@ jobs:
           echo "my_hdhub4ur_ver=$MY_HDHUB4UR_VER" >> $GITHUB_OUTPUT
           echo "my_hicine_ver=$MY_HICINE_VER" >> $GITHUB_OUTPUT
           echo "my_netmirror_ver=$MY_NETMIRROR_VER" >> $GITHUB_OUTPUT
+          echo "my_eclipsia_ver=$MY_ECLIPSIA_VER" >> $GITHUB_OUTPUT
       - name: Download updated plugins from upstream
         if: steps.fetch_versions.outputs.needs_update == 'true'
         continue-on-error: false
@@ -450,6 +455,12 @@ jobs:
           MY_NETMIRROR_VER="${{ steps.fetch_versions.outputs.my_netmirror_ver }}"
           if [ "$NETMIRROR_VER" != "$MY_NETMIRROR_VER" ]; then
             download_with_retry "$ECLIPSIA_URL/netmirror.cs3" "NetMirror.cs3"
+          fi
+          
+          ECLIPSIA_VER="${{ steps.fetch_versions.outputs.eclipsia_ver }}"
+          MY_ECLIPSIA_VER="${{ steps.fetch_versions.outputs.my_eclipsia_ver }}"
+          if [ "$ECLIPSIA_VER" != "$MY_ECLIPSIA_VER" ]; then
+            download_with_retry "$ECLIPSIA_URL/eclipsia.cs3" "Eclipsia.cs3"
           fi
 
       - name: Patch all plugins (remove popups, ads, donation dialogs)
@@ -1047,7 +1058,7 @@ jobs:
           phisher_plugins = ["AniPm", "HiAnime", "StreamPlay", "Reanime", "MovieBoxProviderPH", "AniVortex", "MultiMoviesProvider", "HDhub4u"]
           raghav_plugins = ["Play4u", "Movy", "Anv", "JustPlay", "Multimovies", "VegaMovies", "AniWaves", "HDhub4uR"]
           csx_plugins = ["CineStream", "MoviesDrive"]
-          eclipsia_plugins = ["NetMirror"]
+          eclipsia_plugins = ["NetMirror", "Eclipsia"]
           for plugin in plugins:
               name = plugin["internalName"]
               
@@ -1216,6 +1227,10 @@ jobs:
           NETMIRROR_VER="${{ steps.fetch_versions.outputs.netmirror_ver }}"
           MY_NETMIRROR_VER="${{ steps.fetch_versions.outputs.my_netmirror_ver }}"
           [ "$NETMIRROR_VER" != "$MY_NETMIRROR_VER" ] && MSG+="- Eclipsia NM v$MY_NETMIRROR_VER → v$NETMIRROR_VER"$'\n'
+          
+          ECLIPSIA_VER="${{ steps.fetch_versions.outputs.eclipsia_ver }}"
+          MY_ECLIPSIA_VER="${{ steps.fetch_versions.outputs.my_eclipsia_ver }}"
+          [ "$ECLIPSIA_VER" != "$MY_ECLIPSIA_VER" ] && MSG+="- Eclipsia v$MY_ECLIPSIA_VER → v$ECLIPSIA_VER"$'\n'
           
                     
           MSG+=$'\n'"Donation popups, ads and subscription dialogs stripped."
