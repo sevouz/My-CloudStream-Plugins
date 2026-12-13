@@ -1,6 +1,6 @@
 [
     {
-        "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/AniKoto/icon.png",
         "fileHash": "sha256-07090f499a3e8a38b2290b3d92a1cd3d60d8ae572667271d6a3e3437ca000fe7",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
@@ -38,7 +38,7 @@
             "AnimeMovie",
             "OVA"
         ],
-        "iconUrl": "https://a.favicon.im/ani.pm?larger=true",
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/AniPm/icon.png",
         "apiVersion": 1,
         "fileHash": "sha256-50d0b1fe6dbe528fd897757b6621421d6e49f6a592cdd4f6445481f38343def4"
     },
@@ -51,7 +51,7 @@
         "authors": [
             "Phisher98"
         ],
-        "description": "AniVortex \u2014 Anime, movies & TV series streaming",
+        "description": "AniVortex — Anime, movies & TV series streaming",
         "fileSize": 345628,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
@@ -62,7 +62,7 @@
             "TvSeries",
             "Movie"
         ],
-        "iconUrl": "https://anivortex.in/images/anivortex_logo_transparent.webp",
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/AniVortex/icon.webp",
         "apiVersion": 1,
         "fileHash": "sha256-c8b418c01e50dbe871d7144d54ae8364fd5ceeb6661af61362b179f6fc74e678"
     },
@@ -104,7 +104,7 @@
         ],
         "fileHash": "sha256-c0e394d94928c4755b4bddd96b264b092c88d9adc9de58a911d6099aa24572ac",
         "version": 8,
-        "iconUrl": "https://anv.to/brand/icon-512.png",
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Anv/icon.png",
         "status": 1,
         "apiVersion": 1,
         "internalName": "Anv",
@@ -156,7 +156,7 @@
         "apiVersion": 1
     },
     {
-        "iconUrl": "https://modapk.world/wp-content/uploads/2025/11/Et-90x90.png",
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/CineTvProvider/icon.png",
         "fileHash": "sha256-2d31dfc425d1a7e70442335673a8b5a6352bf856de0f3543531f6b232af992d4",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
@@ -317,7 +317,7 @@
             "Movie",
             "TvSeries"
         ],
-        "iconUrl": "https://hdhub4u.hot/hdhub4ulogo.webp",
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
         "fileHash": "sha256-a2dfe5727e65957c4feb2ff7899a44884f66000d394129249f5164c72884db16"
     },
@@ -340,7 +340,7 @@
             "Anime",
             "AnimeMovie"
         ],
-        "iconUrl": "https://png.pngtree.com/element_our/png/20181227/movie-icon-which-is-designed-for-all-application-purpose-new-png_287896.jpg",
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
         "fileHash": "sha256-d066f3f729916035584e06ee7283b980292d8ac4212285f8e22bfe0e0a61b7cc"
     },
@@ -459,7 +459,7 @@
             "KSHITIJ8473"
         ],
         "status": 1,
-        "iconUrl": "https://www.movy.sx/icon-192x192.png",
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Movy/icon.png",
         "tvTypes": [
             "Movie",
             "TvSeries",
@@ -491,7 +491,7 @@
             "TvSeries",
             "Anime"
         ],
-        "iconUrl": "https://m1.multimovies.courses/assets/img/logo.png",
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Multimovies/icon.png",
         "apiVersion": 1,
         "fileHash": "sha256-646450947283c3b56b480ec12b81fd2e3aa3f38fc321b3897d452fe0c14637ce"
     },
@@ -539,7 +539,7 @@
         "fileHash": "sha256-498fcac4bdf15bc7a59a2bc391e189fb815d8eb98e9299770cde0fd63c5d6dec"
     },
     {
-        "iconUrl": "https://reanime.to/favicon.ico",
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Reanime/icon.ico",
         "tvTypes": [
             "Anime",
             "AnimeMovie",
