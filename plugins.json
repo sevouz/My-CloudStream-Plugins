@@ -606,5 +606,26 @@
     "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
     "apiVersion": 1,
     "fileHash": "sha256-822c71edd1aee5b3207f3ced1a6bb8f4c4398d61a97c94afad069eb8416c52c0"
+  },
+  {
+    "fileHash": "sha256-78e2349874081d5b7da2621bfd046ed8de05b78c2f42f3d148d6cf7bc836263e",
+    "authors": [
+      "Eclipsia"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 10,
+    "internalName": "NetMirror",
+    "fileSize": 790261,
+    "status": 1,
+    "description": "Netflix, Prime Video, Disney+ & more",
+    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/NetMirror.cs3",
+    "apiVersion": 1,
+    "name": "Eclipsia NM",
+    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+    "language": "en",
+    "iconUrl": "https://eclipsia.codefloe.page/cloudstream/icons/soryn.png"
   }
 ]
