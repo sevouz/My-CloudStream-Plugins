@@ -5,7 +5,7 @@ Aggregated Sites
 ## Installation URL
 
 ```
-https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/plugins.json
+https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/repo.json
 ```
 
 **How to Install:**
@@ -16,3 +16,9 @@ https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/plugins.j
 5. Click OK
 
 Your 28 plugins will be available to install!
+
+## Plugin Sources
+- **CNC** (9 plugins): CastleTvProvider, CNC Verse, CNC Verse Mobile, MovieBoxProvider, MovieBoxProviderIN, EasyPlayProvider, ClownIPTVProvider, CineTvProvider, JioTVPlusProvider
+- **Phisher98** (9 plugins): AniKoto, AniPm, HiAnime, StreamPlay, Reanime, MovieBoxPH, AniVortex, MultiMovies, HDhub4u
+- **Raghav** (8 plugins): Play4u, Movy, Anv, JustPlay, Multimovies, VegaMovies, AniWaves, HDhub4uR
+- **Megix** (2 plugins): CineStream, MoviesDrive
