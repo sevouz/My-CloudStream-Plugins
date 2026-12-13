@@ -1112,10 +1112,6 @@ jobs:
           MY_JIOTVPLUS_VER="${{ steps.fetch_versions.outputs.my_jiotvplus_ver }}"
           [ "$JIOTVPLUS_VER" != "$MY_JIOTVPLUS_VER" ] && MSG+="- JioTVPlusProvider v$MY_JIOTVPLUS_VER → v$JIOTVPLUS_VER"$'\n'
           
-          ANIKOTO_VER="${{ steps.fetch_versions.outputs.anikoto_ver }}"
-          MY_ANIKOTO_VER="${{ steps.fetch_versions.outputs.my_anikoto_ver }}"
-          [ "$ANIKOTO_VER" != "$MY_ANIKOTO_VER" ] && MSG+="- AniKoto v$MY_ANIKOTO_VER → v$ANIKOTO_VER"$'\n'
-          
           ANIPM_VER="${{ steps.fetch_versions.outputs.anipm_ver }}"
           MY_ANIPM_VER="${{ steps.fetch_versions.outputs.my_anipm_ver }}"
           [ "$ANIPM_VER" != "$MY_ANIPM_VER" ] && MSG+="- AniPm v$MY_ANIPM_VER → v$ANIPM_VER"$'\n'
