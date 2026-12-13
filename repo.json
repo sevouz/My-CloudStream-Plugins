@@ -1,0 +1,8 @@
+{
+  "name": "My CloudStream Plugins",
+  "description": "Custom CloudStream plugins collection featuring providers from CNC, Phisher98, Raghav, and Megix repositories",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/plugins.json"
+  ]
+}
