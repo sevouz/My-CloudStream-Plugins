@@ -15,4 +15,4 @@ https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/plugins.j
 4. Paste the URL above
 5. Click OK
 
-Your 13 plugins will be available to install!
+Your 28 plugins will be available to install!

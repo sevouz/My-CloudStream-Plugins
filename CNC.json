@@ -1,9 +1,0 @@
-{
-  "name": "My CloudStream Plugins",
-  "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/refs/heads/builds/icon.png",
-  "description": "Aggregated Sites",
-  "manifestVersion": 1,
-  "pluginLists": [
-    "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/plugins.json"
-  ]
-}
