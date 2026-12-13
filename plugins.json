@@ -331,7 +331,7 @@
             "KSHITIJ8473"
         ],
         "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
-        "fileSize": 63177,
+        "fileSize": 46493,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -342,7 +342,7 @@
         ],
         "iconUrl": "https://png.pngtree.com/element_our/png/20181227/movie-icon-which-is-designed-for-all-application-purpose-new-png_287896.jpg",
         "apiVersion": 1,
-        "fileHash": "sha256-3148df6d04ef7556bb48ce5df57446c646f4389a307e7ec1e2f499a5f5662f20"
+        "fileHash": "sha256-d066f3f729916035584e06ee7283b980292d8ac4212285f8e22bfe0e0a61b7cc"
     },
     {
         "authors": [
