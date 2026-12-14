@@ -1,697 +1,697 @@
 [
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniPm.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "AniPm",
-    "internalName": "AniPm",
-    "authors": [
-      "Phisher98"
-    ],
-    "description": "AniPm - Watch Anime Online Free",
-    "fileSize": 221591,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "en",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/AniPm/icon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-50d0b1fe6dbe528fd897757b6621421d6e49f6a592cdd4f6445481f38343def4"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniVortex.cs3",
-    "status": 1,
-    "version": 20,
-    "name": "AniVortex",
-    "internalName": "AniVortex",
-    "authors": [
-      "Phisher98"
-    ],
-    "description": "AniVortex — Anime, movies & TV series streaming",
-    "fileSize": 345628,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "hi",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA",
-      "TvSeries",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/AniVortex/icon.webp",
-    "apiVersion": 1,
-    "fileHash": "sha256-c8b418c01e50dbe871d7144d54ae8364fd5ceeb6661af61362b179f6fc74e678"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniWaves.cs3",
-    "status": 1,
-    "version": 12,
-    "name": "AniWaves",
-    "internalName": "AniWaves",
-    "authors": [
-      "raghav"
-    ],
-    "description": "mostly 720p sub and dub anime",
-    "fileSize": 52334,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "en",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "iconUrl": "https://play-lh.googleusercontent.com/F3jWPSrcSNIACoBThPkbgzWu0ejHPmlCNUTNnfOkDfTTzW027WhzhfmWaT18bYwTT9vM-gGs7bRuU8z6rqqudA",
-    "apiVersion": 1,
-    "fileHash": "sha256-89e1cd7969a7804c84613a0bae28f4134e2cf39a3a141a95e06e11ed5f832dcb"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Anv.cs3",
-    "authors": [
-      "KSHITIJ8473"
-    ],
-    "description": "Anime sub and dub",
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "name": "Anv",
-    "language": "en",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "fileHash": "sha256-c0e394d94928c4755b4bddd96b264b092c88d9adc9de58a911d6099aa24572ac",
-    "version": 8,
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Anv/icon.png",
-    "status": 1,
-    "apiVersion": 1,
-    "internalName": "Anv",
-    "fileSize": 50530
-  },
-  {
-    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CastleTvProvider/icon.png",
-    "fileHash": "sha256-f2847dd8462ea06198a88ca8989e374366cb58cd486726d5d5cb3872212e32dc",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "fileSize": 79153,
-    "status": 1,
-    "language": "ta",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 48,
-    "internalName": "CastleTvProvider",
-    "description": "Castle TV Movies and Series Provider",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CastleTvProvider.cs3",
-    "name": "CastleTvProvider"
-  },
-  {
-    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/CineStream/icon.png",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AsianDrama",
-      "Torrent"
-    ],
-    "internalName": "CineStream",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CineStream.cs3",
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "fileSize": 695013,
-    "authors": [
-      "megix"
-    ],
-    "version": 487,
-    "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b",
-    "status": 1,
-    "language": "en",
-    "name": "CineStream",
-    "description": "One stop solution for Movies, Series, Anime, AsianDrama and Torrents",
-    "apiVersion": 1
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/CineTvProvider/icon.png",
-    "fileHash": "sha256-2d31dfc425d1a7e70442335673a8b5a6352bf856de0f3543531f6b232af992d4",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "fileSize": 39184,
-    "status": 1,
-    "language": "ta",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 37,
-    "internalName": "CineTvProvider",
-    "description": "Clone of Cinema, Memesapp , FilmTV etc",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CineTvProvider.cs3",
-    "name": "CineTvProvider"
-  },
-  {
-    "version": 2,
-    "language": "en",
-    "internalName": "ClownIPTVProvider",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/ClownIPTVProvider.cs3",
-    "authors": [
-      "NivinCNC"
-    ],
-    "name": "ClownIPTVProvider",
-    "status": 1,
-    "fileSize": 42754,
-    "description": "Clown IPTV - 28k+ live TV channels from around the world (HLS)",
-    "fileHash": "sha256-3fb6c407392733b6294355ad2483bc4320535243df71c1b4c4bd12f66c150329",
-    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/ClownIPTVProvider/icon.png",
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "tvTypes": [
-      "Live"
-    ],
-    "apiVersion": 1
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/master/Logos/mirrorverse.png",
-    "fileHash": "sha256-be131b46a195b0678991306fd0248a7b316f37062fe7b57e93ec34661fb52e80",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "fileSize": 86512,
-    "status": 1,
-    "language": "ta",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 117,
-    "internalName": "CNC Verse",
-    "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CNC Verse.cs3",
-    "name": "Mirror Verse"
-  },
-  {
-    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse%20Mobile/logo.jpeg",
-    "fileHash": "sha256-45d2ceb35da8a1357a787774360e314604256f510a7d2ea9cfd90009aaec048f",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "fileSize": 92398,
-    "status": 1,
-    "language": "ta",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 15,
-    "internalName": "CNC Verse Mobile",
-    "description": "NetMirror Mobile API",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CNC Verse Mobile.cs3",
-    "name": "Mirror Verse Mobile"
-  },
-  {
-    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/EasyPlayProvider/icon.png",
-    "fileHash": "sha256-4bc630af6681567edeeaa52eee400ab53f06e45077959f22e0daa22c05723eda",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "fileSize": 65946,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 12,
-    "internalName": "EasyPlayProvider",
-    "description": "EasyPlay IPTV Live TV channels (auto-leased Xtream playlist, no login)",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EasyPlayProvider.cs3",
-    "name": "EasyPlayProvider"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4u.cs3",
-    "status": 1,
-    "version": 64,
-    "name": "HDhub4u",
-    "internalName": "HDhub4u",
-    "authors": [
-      "Phisher98"
-    ],
-    "fileSize": 247191,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/HDHUB.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-36b8dfe29627097c842da03651d081014c73413db856b0e1a01c9cea0fae0cd8"
-  },
-  {
-    "apiVersion": 1,
-    "fileHash": "sha256-0080d13f3a608264f969fdd16359885da8834d6a97d7f8459a7cd1dfec28cb46",
-    "status": 1,
-    "tvTypes": [
-      "Anime",
-      "OVA"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hianime.at&sz=%size%",
-    "authors": [
-      "Phisher98"
-    ],
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "en",
-    "description": null,
-    "version": 5,
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiAnime.cs3",
-    "internalName": "HiAnime",
-    "fileSize": 200239,
-    "name": "HiAnime"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4uR.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "HDhub4uR",
-    "internalName": "HDhub4uR",
-    "authors": [
-      "KSHITIJ8473"
-    ],
-    "description": "movies and series in hindi and english",
-    "fileSize": 75472,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
-    "apiVersion": 1,
-    "fileHash": "sha256-a2dfe5727e65957c4feb2ff7899a44884f66000d394129249f5164c72884db16"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "HiCine",
-    "internalName": "HiCine",
-    "authors": [
-      "KSHITIJ8473"
-    ],
-    "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
-    "fileSize": 46493,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-d066f3f729916035584e06ee7283b980292d8ac4212285f8e22bfe0e0a61b7cc"
-  },
-  {
-    "authors": [
-      "NivinCNC"
-    ],
-    "language": "ta",
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/JioTVPlusProvider.cs3",
-    "fileHash": "sha256-5a099f0e38c218ed8cf53b9584a5eb53e1690cc3ad9899f8be0f5cd273726e61",
-    "internalName": "JioTVPlusProvider",
-    "apiVersion": 1,
-    "description": "Jio TV+ premium live channels (Sun bouquet, sports & more)",
-    "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/JioTVPlusProvider/logo.png",
-    "fileSize": 51966,
-    "status": 1,
-    "name": "JioTVPlusProvider",
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 2
-  },
-  {
-    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProvider/icon.png",
-    "fileHash": "sha256-d30e506d3f53e7adca130b91cc7203dcf7de3f71b1800d66531e02809cd0bdc3",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "fileSize": 87819,
-    "status": 1,
-    "language": "ta",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 56,
-    "internalName": "MovieBoxProvider",
-    "description": "Multi Language Movies and Series Provider",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProvider.cs3",
-    "name": "MovieBoxProvider"
-  },
-  {
-    "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png",
-    "fileHash": "sha256-5fb23eedbfd0a3525d0211ba2f7ce4e81df7c4302f110e2335edbd9d1433665a",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "fileSize": 85577,
-    "status": 1,
-    "language": "ta",
-    "authors": [
-      "NivinCNC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 58,
-    "internalName": "MovieBoxProviderIN",
-    "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderIN.cs3",
-    "name": "MovieBoxProviderIN"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/moviebox.png",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "internalName": "MovieBoxProviderPH",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderPH.cs3",
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "fileSize": 373891,
-    "authors": [
-      "Phisher98"
-    ],
-    "version": 49,
-    "fileHash": "sha256-b50ceec55b9f76da77844006546c66494f1df98eff16b01c826838d0a0aabf00",
-    "status": 1,
-    "language": "en",
-    "name": "MovieBoxPH",
-    "description": "Multi Language Movies and Series Provider (Phisher98 version)",
-    "apiVersion": 1
-  },
-  {
-    "version": 33,
-    "fileSize": 47290,
-    "description": "High Quality Movies and TV Shows",
-    "internalName": "MoviesDrive",
-    "fileHash": "sha256-52758210caa1cf0a6dc929d0f73fec5919e0ab66e5eddf6386ed30f7c771980a",
-    "status": 1,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "authors": [
-      "megix"
-    ],
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MoviesDrive.cs3",
-    "apiVersion": 1,
-    "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/MoviesDrive/icon.png",
-    "name": "MoviesDrive",
-    "tvTypes": [
-      "TvSeries",
-      "Movie",
-      "AsianDrama",
-      "Anime"
-    ],
-    "language": "hi"
-  },
-  {
-    "description": "Movy - Movies and TV shows with multi-language audio (English, German, French, Hindi, Spanish, Tamil and more)",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Movy.cs3",
-    "language": "en",
-    "apiVersion": 1,
-    "authors": [
-      "KSHITIJ8473"
-    ],
-    "status": 1,
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Movy/icon.png",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime",
-      "AnimeMovie"
-    ],
-    "fileHash": "sha256-0bf372d17d3048ffb7fa8eb5d0e09786af91bc2bad6d472c5b7ed7b7b8f6abe2",
-    "version": 7,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "fileSize": 58031,
-    "name": "Movy",
-    "internalName": "Movy"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Multimovies.cs3",
-    "status": 1,
-    "version": 15,
-    "name": "Multimovies",
-    "internalName": "Multimovies",
-    "authors": [
-      "raghav,phisher,csksy"
-    ],
-    "description": "Multimovies - Movies, TV Shows & Anime",
-    "fileSize": 134459,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Multimovies/icon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-646450947283c3b56b480ec12b81fd2e3aa3f38fc321b3897d452fe0c14637ce"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MultiMoviesProvider.cs3",
-    "status": 1,
-    "version": 59,
-    "name": "MultiMoviesProvider",
-    "internalName": "MultiMoviesProvider",
-    "authors": [
-      "Phisher98"
-    ],
-    "description": "Indian Multi-language HD Provider",
-    "fileSize": 282625,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "hi",
-    "tvTypes": [
-      "Movie",
-      "TvSeries",
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/MultiMoviesProvider/icon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-2276de425968b177bef8daea36d9558cd0518a44e26bf97a867c03f6092c99e9"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Play4u.cs3",
-    "status": 1,
-    "version": 1,
-    "name": "Play4u",
-    "internalName": "Play4u",
-    "authors": [
-      "KSHITIJ8473"
-    ],
-    "description": "Play4u - Movies and series with multi-language audio and quality options",
-    "fileSize": 44916,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=play4u.org&sz=64",
-    "apiVersion": 1,
-    "fileHash": "sha256-498fcac4bdf15bc7a59a2bc391e189fb815d8eb98e9299770cde0fd63c5d6dec"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Reanime/icon.ico",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
-    ],
-    "internalName": "Reanime",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Reanime.cs3",
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "fileSize": 254785,
-    "authors": [
-      "Phisher98"
-    ],
-    "version": 6,
-    "fileHash": "sha256-07e127c1cccebdfc5216d98f180f8f11464d6f2d48b12f93e157b0475acecfc6",
-    "status": 1,
-    "language": "en",
-    "name": "Reanime",
-    "description": "Reanime - Anime streaming",
-    "apiVersion": 1
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/JustPlay.cs3",
-    "status": 1,
-    "version": 57,
-    "name": "JustPlay",
-    "internalName": "JustPlay",
-    "authors": [
-      "KSHITIJ8473"
-    ],
-    "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-    "fileSize": 670052,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
-    "apiVersion": 1,
-    "fileHash": "sha256-ab71074607ae5f038d826acec875a8cb600c0ee69f479dfdec7859045ceaeb7f"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "status": 1,
-    "version": 746,
-    "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-    "fileSize": 2470427,
-    "language": "en",
-    "authors": [
-      "Phisher98",
-      "Hexated"
-    ],
-    "description": "#1 best extention based on MultiAPI",
-    "fileHash": "sha256-db1bbd8dca67dead5d3cb9bd751f7270de990528a9e7863e9f8937c8d85720ee",
-    "internalName": "StreamPlay",
-    "name": "StreamPlay",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries",
-      "Anime",
-      "Movie",
-      "Cartoon",
-      "AnimeMovie"
-    ],
-    "apiVersion": 1
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/VegaMovies.cs3",
-    "status": 1,
-    "version": 11,
-    "name": "VegaMovies",
-    "internalName": "VegaMovies",
-    "authors": [
-      "KSHITIJ8473"
-    ],
-    "description": "Movies and series from Vegamovies and Rogmovies in one place",
-    "fileSize": 75291,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
-    "apiVersion": 1,
-    "fileHash": "sha256-822c71edd1aee5b3207f3ced1a6bb8f4c4398d61a97c94afad069eb8416c52c0"
-  },
-  {
-    "fileHash": "sha256-78e2349874081d5b7da2621bfd046ed8de05b78c2f42f3d148d6cf7bc836263e",
-    "authors": [
-      "Eclipsia"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 10,
-    "internalName": "NetMirror",
-    "fileSize": 790261,
-    "status": 1,
-    "description": "Netflix, Prime Video, Disney+ & more",
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/NetMirror.cs3",
-    "apiVersion": 1,
-    "name": "Eclipsia NM",
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "en",
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/NetMirror/icon.png"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Eclipsia.cs3",
-    "status": 1,
-    "version": 22,
-    "name": "Eclipsia",
-    "internalName": "Eclipsia",
-    "authors": [
-      "Eclipsia"
-    ],
-    "description": "Curated collection of Providers",
-    "fileSize": 1137981,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Eclipsia/icon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-50194cfdc3e161cdacfb15d3a5220863079cbca7e840b664377c4e9e9a0c78a3"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaAnime.cs3",
-    "status": 1,
-    "version": 14,
-    "name": "EclipsiaAnime",
-    "internalName": "EclipsiaAnime",
-    "authors": [
-      "Eclipsia"
-    ],
-    "description": "AniList & Kitsu Catalog with Anime Providers",
-    "fileSize": 1062195,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "en",
-    "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA",
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/EclipsiaAnime/icon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-c756730638e31fad68a5da30dc9ebb72029b1dd80fbe79f9b4214a494eaab3ae"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaBDIX.cs3",
-    "status": 1,
-    "version": 10,
-    "name": "EclipsiaBDIX",
-    "internalName": "EclipsiaBDIX",
-    "authors": [
-      "Eclipsia"
-    ],
-    "description": "Bangladesh Only",
-    "fileSize": 902135,
-    "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-    "language": "en",
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/EclipsiaBDIX/icon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-962cc07dd2493a28086baa9577e6eb230d75dd93d261a5f5e1de3314e273edc0"
-  }
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniPm.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "AniPm",
+        "internalName": "AniPm",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "AniPm - Watch Anime Online Free",
+        "fileSize": 221591,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/AniPm/icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-50d0b1fe6dbe528fd897757b6621421d6e49f6a592cdd4f6445481f38343def4"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniVortex.cs3",
+        "status": 1,
+        "version": 20,
+        "name": "AniVortex",
+        "internalName": "AniVortex",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "AniVortex \u2014 Anime, movies & TV series streaming",
+        "fileSize": 345628,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "hi",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA",
+            "TvSeries",
+            "Movie"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/AniVortex/icon.webp",
+        "apiVersion": 1,
+        "fileHash": "sha256-c8b418c01e50dbe871d7144d54ae8364fd5ceeb6661af61362b179f6fc74e678"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniWaves.cs3",
+        "status": 1,
+        "version": 12,
+        "name": "AniWaves",
+        "internalName": "AniWaves",
+        "authors": [
+            "raghav"
+        ],
+        "description": "mostly 720p sub and dub anime",
+        "fileSize": 52334,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "iconUrl": "https://play-lh.googleusercontent.com/F3jWPSrcSNIACoBThPkbgzWu0ejHPmlCNUTNnfOkDfTTzW027WhzhfmWaT18bYwTT9vM-gGs7bRuU8z6rqqudA",
+        "apiVersion": 1,
+        "fileHash": "sha256-89e1cd7969a7804c84613a0bae28f4134e2cf39a3a141a95e06e11ed5f832dcb"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Anv.cs3",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Anime sub and dub",
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "name": "Anv",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "fileHash": "sha256-c0e394d94928c4755b4bddd96b264b092c88d9adc9de58a911d6099aa24572ac",
+        "version": 8,
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Anv/icon.png",
+        "status": 1,
+        "apiVersion": 1,
+        "internalName": "Anv",
+        "fileSize": 50530
+    },
+    {
+        "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CastleTvProvider/icon.png",
+        "fileHash": "sha256-f2847dd8462ea06198a88ca8989e374366cb58cd486726d5d5cb3872212e32dc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "fileSize": 79153,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "NivinCNC"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 48,
+        "internalName": "CastleTvProvider",
+        "description": "Castle TV Movies and Series Provider",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CastleTvProvider.cs3",
+        "name": "CastleTvProvider"
+    },
+    {
+        "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/CineStream/icon.png",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AsianDrama",
+            "Torrent"
+        ],
+        "internalName": "CineStream",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CineStream.cs3",
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "fileSize": 695013,
+        "authors": [
+            "megix"
+        ],
+        "version": 487,
+        "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b",
+        "status": 1,
+        "language": "en",
+        "name": "CineStream",
+        "description": "One stop solution for Movies, Series, Anime, AsianDrama and Torrents",
+        "apiVersion": 1
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/CineTvProvider/icon.png",
+        "fileHash": "sha256-2d31dfc425d1a7e70442335673a8b5a6352bf856de0f3543531f6b232af992d4",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "fileSize": 39184,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "NivinCNC"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 37,
+        "internalName": "CineTvProvider",
+        "description": "Clone of Cinema, Memesapp , FilmTV etc",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CineTvProvider.cs3",
+        "name": "CineTvProvider"
+    },
+    {
+        "version": 2,
+        "language": "en",
+        "internalName": "ClownIPTVProvider",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/ClownIPTVProvider.cs3",
+        "authors": [
+            "NivinCNC"
+        ],
+        "name": "ClownIPTVProvider",
+        "status": 1,
+        "fileSize": 42754,
+        "description": "Clown IPTV - 28k+ live TV channels from around the world (HLS)",
+        "fileHash": "sha256-3fb6c407392733b6294355ad2483bc4320535243df71c1b4c4bd12f66c150329",
+        "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/ClownIPTVProvider/icon.png",
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "tvTypes": [
+            "Live"
+        ],
+        "apiVersion": 1
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/master/Logos/mirrorverse.png",
+        "fileHash": "sha256-be131b46a195b0678991306fd0248a7b316f37062fe7b57e93ec34661fb52e80",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "fileSize": 86512,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "NivinCNC"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 117,
+        "internalName": "CNC Verse",
+        "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CNC Verse.cs3",
+        "name": "Mirror Verse"
+    },
+    {
+        "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CNC%20Verse%20Mobile/logo.jpeg",
+        "fileHash": "sha256-45d2ceb35da8a1357a787774360e314604256f510a7d2ea9cfd90009aaec048f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "fileSize": 92398,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "NivinCNC"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 15,
+        "internalName": "CNC Verse Mobile",
+        "description": "NetMirror Mobile API",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/CNC Verse Mobile.cs3",
+        "name": "Mirror Verse Mobile"
+    },
+    {
+        "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/EasyPlayProvider/icon.png",
+        "fileHash": "sha256-4bc630af6681567edeeaa52eee400ab53f06e45077959f22e0daa22c05723eda",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "fileSize": 65946,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "NivinCNC"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 12,
+        "internalName": "EasyPlayProvider",
+        "description": "EasyPlay IPTV Live TV channels (auto-leased Xtream playlist, no login)",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EasyPlayProvider.cs3",
+        "name": "EasyPlayProvider"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4u.cs3",
+        "status": 1,
+        "version": 64,
+        "name": "HDhub4u",
+        "internalName": "HDhub4u",
+        "authors": [
+            "Phisher98"
+        ],
+        "fileSize": 247191,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/HDHUB.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-36b8dfe29627097c842da03651d081014c73413db856b0e1a01c9cea0fae0cd8"
+    },
+    {
+        "apiVersion": 1,
+        "fileHash": "sha256-0080d13f3a608264f969fdd16359885da8834d6a97d7f8459a7cd1dfec28cb46",
+        "status": 1,
+        "tvTypes": [
+            "Anime",
+            "OVA"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hianime.at&sz=%size%",
+        "authors": [
+            "Phisher98"
+        ],
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "description": null,
+        "version": 5,
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiAnime.cs3",
+        "internalName": "HiAnime",
+        "fileSize": 200239,
+        "name": "HiAnime"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4uR.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "HDhub4uR",
+        "internalName": "HDhub4uR",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "movies and series in hindi and english",
+        "fileSize": 75472,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
+        "apiVersion": 1,
+        "fileHash": "sha256-a2dfe5727e65957c4feb2ff7899a44884f66000d394129249f5164c72884db16"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
+        "status": 1,
+        "version": 10,
+        "name": "HiCine",
+        "internalName": "HiCine",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
+        "fileSize": 46493,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-d066f3f729916035584e06ee7283b980292d8ac4212285f8e22bfe0e0a61b7cc"
+    },
+    {
+        "authors": [
+            "NivinCNC"
+        ],
+        "language": "ta",
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/JioTVPlusProvider.cs3",
+        "fileHash": "sha256-5a099f0e38c218ed8cf53b9584a5eb53e1690cc3ad9899f8be0f5cd273726e61",
+        "internalName": "JioTVPlusProvider",
+        "apiVersion": 1,
+        "description": "Jio TV+ premium live channels (Sun bouquet, sports & more)",
+        "iconUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/master/Logos/JioTVPlusProvider/logo.png",
+        "fileSize": 51966,
+        "status": 1,
+        "name": "JioTVPlusProvider",
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 2
+    },
+    {
+        "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProvider/icon.png",
+        "fileHash": "sha256-d30e506d3f53e7adca130b91cc7203dcf7de3f71b1800d66531e02809cd0bdc3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "fileSize": 87819,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "NivinCNC"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 56,
+        "internalName": "MovieBoxProvider",
+        "description": "Multi Language Movies and Series Provider",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProvider.cs3",
+        "name": "MovieBoxProvider"
+    },
+    {
+        "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png",
+        "fileHash": "sha256-5fb23eedbfd0a3525d0211ba2f7ce4e81df7c4302f110e2335edbd9d1433665a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "fileSize": 85577,
+        "status": 1,
+        "language": "ta",
+        "authors": [
+            "NivinCNC"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 58,
+        "internalName": "MovieBoxProviderIN",
+        "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderIN.cs3",
+        "name": "MovieBoxProviderIN"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/moviebox.png",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "internalName": "MovieBoxProviderPH",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderPH.cs3",
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "fileSize": 373891,
+        "authors": [
+            "Phisher98"
+        ],
+        "version": 49,
+        "fileHash": "sha256-b50ceec55b9f76da77844006546c66494f1df98eff16b01c826838d0a0aabf00",
+        "status": 1,
+        "language": "en",
+        "name": "MovieBoxPH",
+        "description": "Multi Language Movies and Series Provider (Phisher98 version)",
+        "apiVersion": 1
+    },
+    {
+        "version": 33,
+        "fileSize": 47290,
+        "description": "High Quality Movies and TV Shows",
+        "internalName": "MoviesDrive",
+        "fileHash": "sha256-52758210caa1cf0a6dc929d0f73fec5919e0ab66e5eddf6386ed30f7c771980a",
+        "status": 1,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "authors": [
+            "megix"
+        ],
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MoviesDrive.cs3",
+        "apiVersion": 1,
+        "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/MoviesDrive/icon.png",
+        "name": "MoviesDrive",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "AsianDrama",
+            "Anime"
+        ],
+        "language": "hi"
+    },
+    {
+        "description": "Movy - Movies and TV shows with multi-language audio (English, German, French, Hindi, Spanish, Tamil and more)",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Movy.cs3",
+        "language": "en",
+        "apiVersion": 1,
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "status": 1,
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Movy/icon.png",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie"
+        ],
+        "fileHash": "sha256-0bf372d17d3048ffb7fa8eb5d0e09786af91bc2bad6d472c5b7ed7b7b8f6abe2",
+        "version": 7,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "fileSize": 58031,
+        "name": "Movy",
+        "internalName": "Movy"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Multimovies.cs3",
+        "status": 1,
+        "version": 15,
+        "name": "Multimovies",
+        "internalName": "Multimovies",
+        "authors": [
+            "raghav,phisher,csksy"
+        ],
+        "description": "Multimovies - Movies, TV Shows & Anime",
+        "fileSize": 134459,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Multimovies/icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-646450947283c3b56b480ec12b81fd2e3aa3f38fc321b3897d452fe0c14637ce"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MultiMoviesProvider.cs3",
+        "status": 1,
+        "version": 59,
+        "name": "MultiMoviesProvider",
+        "internalName": "MultiMoviesProvider",
+        "authors": [
+            "Phisher98"
+        ],
+        "description": "Indian Multi-language HD Provider",
+        "fileSize": 282625,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/LikDev-256/likdev256-tamil-providers/master/MultiMoviesProvider/icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-2276de425968b177bef8daea36d9558cd0518a44e26bf97a867c03f6092c99e9"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Play4u.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Play4u",
+        "internalName": "Play4u",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Play4u - Movies and series with multi-language audio and quality options",
+        "fileSize": 44916,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=play4u.org&sz=64",
+        "apiVersion": 1,
+        "fileHash": "sha256-498fcac4bdf15bc7a59a2bc391e189fb815d8eb98e9299770cde0fd63c5d6dec"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Reanime/icon.ico",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "internalName": "Reanime",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Reanime.cs3",
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "fileSize": 254785,
+        "authors": [
+            "Phisher98"
+        ],
+        "version": 6,
+        "fileHash": "sha256-07e127c1cccebdfc5216d98f180f8f11464d6f2d48b12f93e157b0475acecfc6",
+        "status": 1,
+        "language": "en",
+        "name": "Reanime",
+        "description": "Reanime - Anime streaming",
+        "apiVersion": 1
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/JustPlay.cs3",
+        "status": 1,
+        "version": 57,
+        "name": "JustPlay",
+        "internalName": "JustPlay",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
+        "fileSize": 670052,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
+        "apiVersion": 1,
+        "fileHash": "sha256-ab71074607ae5f038d826acec875a8cb600c0ee69f479dfdec7859045ceaeb7f"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "status": 1,
+        "version": 748,
+        "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
+        "fileSize": 2369993,
+        "language": "en",
+        "authors": [
+            "Phisher98",
+            "Hexated"
+        ],
+        "description": "#1 best extention based on MultiAPI",
+        "fileHash": "sha256-10cbf2a83f9ce04cbe26448a220cf7d10c462eacf597eb7c85166edd0ec60f56",
+        "internalName": "StreamPlay",
+        "name": "StreamPlay",
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Anime",
+            "Movie",
+            "Cartoon",
+            "AnimeMovie"
+        ],
+        "apiVersion": 1
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/VegaMovies.cs3",
+        "status": 1,
+        "version": 11,
+        "name": "VegaMovies",
+        "internalName": "VegaMovies",
+        "authors": [
+            "KSHITIJ8473"
+        ],
+        "description": "Movies and series from Vegamovies and Rogmovies in one place",
+        "fileSize": 75291,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
+        "apiVersion": 1,
+        "fileHash": "sha256-822c71edd1aee5b3207f3ced1a6bb8f4c4398d61a97c94afad069eb8416c52c0"
+    },
+    {
+        "fileHash": "sha256-78e2349874081d5b7da2621bfd046ed8de05b78c2f42f3d148d6cf7bc836263e",
+        "authors": [
+            "Eclipsia"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 10,
+        "internalName": "NetMirror",
+        "fileSize": 790261,
+        "status": 1,
+        "description": "Netflix, Prime Video, Disney+ & more",
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/NetMirror.cs3",
+        "apiVersion": 1,
+        "name": "Eclipsia NM",
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/NetMirror/icon.png"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Eclipsia.cs3",
+        "status": 1,
+        "version": 22,
+        "name": "Eclipsia",
+        "internalName": "Eclipsia",
+        "authors": [
+            "Eclipsia"
+        ],
+        "description": "Curated collection of Providers",
+        "fileSize": 1137981,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Eclipsia/icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-50194cfdc3e161cdacfb15d3a5220863079cbca7e840b664377c4e9e9a0c78a3"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaAnime.cs3",
+        "status": 1,
+        "version": 14,
+        "name": "EclipsiaAnime",
+        "internalName": "EclipsiaAnime",
+        "authors": [
+            "Eclipsia"
+        ],
+        "description": "AniList & Kitsu Catalog with Anime Providers",
+        "fileSize": 1062195,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA",
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/EclipsiaAnime/icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-c756730638e31fad68a5da30dc9ebb72029b1dd80fbe79f9b4214a494eaab3ae"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaBDIX.cs3",
+        "status": 1,
+        "version": 10,
+        "name": "EclipsiaBDIX",
+        "internalName": "EclipsiaBDIX",
+        "authors": [
+            "Eclipsia"
+        ],
+        "description": "Bangladesh Only",
+        "fileSize": 902135,
+        "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
+        "language": "en",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/EclipsiaBDIX/icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-962cc07dd2493a28086baa9577e6eb230d75dd93d261a5f5e1de3314e273edc0"
+    }
 ]
