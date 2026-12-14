@@ -2,14 +2,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniPm.cs3",
         "status": 1,
-        "version": 3,
+        "version": 4,
         "name": "AniPm",
         "internalName": "AniPm",
         "authors": [
             "Phisher98"
         ],
         "description": "AniPm - Watch Anime Online Free",
-        "fileSize": 221591,
+        "fileSize": 257239,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -19,7 +19,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/AniPm/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-50d0b1fe6dbe528fd897757b6621421d6e49f6a592cdd4f6445481f38343def4"
+        "fileHash": "sha256-2fdd808cd4471a54dd24f0a4fc5f48d5dccb7d140a1a686520f7f01b57b5f774"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniVortex.cs3",
@@ -564,16 +564,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 749,
+        "version": 750,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2370162,
+        "fileSize": 2371646,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-fc0eef5ed9e20f1f989f86b1b21d4d42a505e141bb0219baff42c43f4af2e795",
+        "fileHash": "sha256-733193f01c64e4add0144e5eaa20d273a850f0f1e265d03cb7dd7cddbcab6156",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
