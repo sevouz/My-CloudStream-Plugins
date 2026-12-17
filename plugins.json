@@ -564,16 +564,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 754,
+        "version": 760,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2371356,
+        "fileSize": 2413194,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-50d7600ecaf2277607124a9c8ee214136edb5b0b6188e61ab3335ecda6a558b8",
+        "fileHash": "sha256-d6b92699c201445111d897c07f956c853c700fec3009ebb6ddc0bb05280f3b0e",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
