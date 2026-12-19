@@ -240,13 +240,13 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4u.cs3",
         "status": 1,
-        "version": 64,
+        "version": 65,
         "name": "HDhub4u",
         "internalName": "HDhub4u",
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 247191,
+        "fileSize": 270656,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -256,7 +256,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/HDHUB.png",
         "apiVersion": 1,
-        "fileHash": "sha256-36b8dfe29627097c842da03651d081014c73413db856b0e1a01c9cea0fae0cd8"
+        "fileHash": "sha256-bf1a8e553c356c69b943c76646b49d35617b83bf311e5a8f34acd0e3d6e0f138"
     },
     {
         "apiVersion": 1,
@@ -564,16 +564,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 765,
+        "version": 766,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2503151,
+        "fileSize": 2451999,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-136a0fc8cbfecc94c88f067876d0e7597132522149c24de3b922c6bdc426b598",
+        "fileHash": "sha256-3661cf62f45ba40b0e78cddb578688839bd6abe3f61bbe4c738fd8f8d7cd77ee",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
