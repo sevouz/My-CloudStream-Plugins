@@ -445,10 +445,10 @@
             "Anime",
             "AnimeMovie"
         ],
-        "fileHash": "sha256-0bf372d17d3048ffb7fa8eb5d0e09786af91bc2bad6d472c5b7ed7b7b8f6abe2",
-        "version": 7,
+        "fileHash": "sha256-ce751099687ff407a9e6dbd3d6536ae874bb6e8bd2a9709c86e544dbd2007ba4",
+        "version": 8,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 58031,
+        "fileSize": 58678,
         "name": "Movy",
         "internalName": "Movy"
     },
@@ -542,14 +542,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/JustPlay.cs3",
         "status": 1,
-        "version": 57,
+        "version": 58,
         "name": "JustPlay",
         "internalName": "JustPlay",
         "authors": [
             "KSHITIJ8473"
         ],
         "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-        "fileSize": 670052,
+        "fileSize": 664192,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -558,7 +558,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-ab71074607ae5f038d826acec875a8cb600c0ee69f479dfdec7859045ceaeb7f"
+        "fileHash": "sha256-b17880bd4b6069baa1a913b65bbd314bf4071450bff69b02eda9c74f6f1771ed"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
