@@ -676,14 +676,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaBDIX.cs3",
         "status": 1,
-        "version": 10,
+        "version": 13,
         "name": "EclipsiaBDIX",
         "internalName": "EclipsiaBDIX",
         "authors": [
             "Eclipsia"
         ],
         "description": "Bangladesh Only",
-        "fileSize": 902135,
+        "fileSize": 921133,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -692,6 +692,6 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/EclipsiaBDIX/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-962cc07dd2493a28086baa9577e6eb230d75dd93d261a5f5e1de3314e273edc0"
+        "fileHash": "sha256-3b5cb7254301cd15c9646a19d092aad78e3867e20e7cf1af2ea3c7ac77691ea8"
     }
 ]
