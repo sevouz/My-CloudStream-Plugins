@@ -455,14 +455,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Multimovies.cs3",
         "status": 1,
-        "version": 15,
+        "version": 16,
         "name": "Multimovies",
         "internalName": "Multimovies",
         "authors": [
             "raghav,phisher,csksy"
         ],
         "description": "Multimovies - Movies, TV Shows & Anime",
-        "fileSize": 134459,
+        "fileSize": 147272,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -472,7 +472,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Multimovies/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-646450947283c3b56b480ec12b81fd2e3aa3f38fc321b3897d452fe0c14637ce"
+        "fileHash": "sha256-48f9226007d4c62cd0b4866501f60f0297732c3a42eeefa795813265a39379bf"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MultiMoviesProvider.cs3",
@@ -542,14 +542,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/JustPlay.cs3",
         "status": 1,
-        "version": 59,
+        "version": 60,
         "name": "JustPlay",
         "internalName": "JustPlay",
         "authors": [
             "KSHITIJ8473"
         ],
         "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-        "fileSize": 701070,
+        "fileSize": 710490,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -558,7 +558,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-500ecf479a27f0196d5cc470132aa21149f321457a50ab529a0be0d2291dc64d"
+        "fileHash": "sha256-d33aac33824c6d19186e5323d0bb072fe3fcbcf61fae18525a0e1e843b7cffa4"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
