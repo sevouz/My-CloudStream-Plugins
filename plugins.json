@@ -345,10 +345,10 @@
     },
     {
         "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProvider/icon.png",
-        "fileHash": "sha256-d30e506d3f53e7adca130b91cc7203dcf7de3f71b1800d66531e02809cd0bdc3",
+        "fileHash": "sha256-98fe0371b8b804d8272a99bf1f27bc0e52674a74b3f86ace6fb438773720e283",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 87819,
+        "fileSize": 85925,
         "status": 1,
         "language": "ta",
         "authors": [
@@ -358,7 +358,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 56,
+        "version": 57,
         "internalName": "MovieBoxProvider",
         "description": "Multi Language Movies and Series Provider",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProvider.cs3",
@@ -366,10 +366,10 @@
     },
     {
         "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png",
-        "fileHash": "sha256-5fb23eedbfd0a3525d0211ba2f7ce4e81df7c4302f110e2335edbd9d1433665a",
+        "fileHash": "sha256-38c0b0e8e16e0decb1c949f9be68580e19a1577e672d8fcf4db54fe503ad3b32",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 85577,
+        "fileSize": 83608,
         "status": 1,
         "language": "ta",
         "authors": [
@@ -379,7 +379,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 58,
+        "version": 59,
         "internalName": "MovieBoxProviderIN",
         "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderIN.cs3",
@@ -608,7 +608,7 @@
         "fileHash": "sha256-822c71edd1aee5b3207f3ced1a6bb8f4c4398d61a97c94afad069eb8416c52c0"
     },
     {
-        "fileHash": "sha256-78e2349874081d5b7da2621bfd046ed8de05b78c2f42f3d148d6cf7bc836263e",
+        "fileHash": "sha256-7e6b87d9ffc2be6e17bcdc4a772ce736c595dd29af508ce0febf3392b7ddfa8b",
         "authors": [
             "Eclipsia"
         ],
@@ -616,9 +616,9 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 10,
+        "version": 11,
         "internalName": "NetMirror",
-        "fileSize": 790261,
+        "fileSize": 795425,
         "status": 1,
         "description": "Netflix, Prime Video, Disney+ & more",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/NetMirror.cs3",
