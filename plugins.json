@@ -394,12 +394,12 @@
         "internalName": "MovieBoxProviderPH",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderPH.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 376557,
+        "fileSize": 390849,
         "authors": [
             "Phisher98"
         ],
-        "version": 53,
-        "fileHash": "sha256-9e3969c39e33e63775dfea6ee1fd22e23cb4c6d293172b117e0aac9bfbe92077",
+        "version": 54,
+        "fileHash": "sha256-19953169b018e7fccccd09b5e751b1687c41175dd0eb30c3bf0433d1d7e3a026",
         "status": 1,
         "language": "en",
         "name": "MovieBoxPH",
@@ -564,16 +564,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 776,
+        "version": 777,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2575012,
+        "fileSize": 2576185,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-1d7833548d2c07c9a8dbbf88945abedb98f2b42dbd60a8b1a102c498ec5e0964",
+        "fileHash": "sha256-b6779a55de041f4696b767329f9fadee21b07bfbf7f60297cfd665240a20e0d4",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
