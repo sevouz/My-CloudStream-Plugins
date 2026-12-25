@@ -24,14 +24,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniVortex.cs3",
         "status": 1,
-        "version": 20,
+        "version": 21,
         "name": "AniVortex",
         "internalName": "AniVortex",
         "authors": [
             "Phisher98"
         ],
         "description": "AniVortex \u2014 Anime, movies & TV series streaming",
-        "fileSize": 345628,
+        "fileSize": 338985,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -43,7 +43,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/AniVortex/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-c8b418c01e50dbe871d7144d54ae8364fd5ceeb6661af61362b179f6fc74e678"
+        "fileHash": "sha256-da73086ca5d0d268a31f3779c2f81e844d6504fd7276e9878300aa2229099647"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniWaves.cs3",
@@ -240,13 +240,13 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4u.cs3",
         "status": 1,
-        "version": 65,
+        "version": 67,
         "name": "HDhub4u",
         "internalName": "HDhub4u",
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 270656,
+        "fileSize": 278556,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -256,7 +256,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/HDHUB.png",
         "apiVersion": 1,
-        "fileHash": "sha256-bf1a8e553c356c69b943c76646b49d35617b83bf311e5a8f34acd0e3d6e0f138"
+        "fileHash": "sha256-32f0d5e8e21f8390a3a80e576b3908387c5cb497a2a0dc47ee9023f74af3c83d"
     },
     {
         "apiVersion": 1,
@@ -394,12 +394,12 @@
         "internalName": "MovieBoxProviderPH",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderPH.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 375578,
+        "fileSize": 376173,
         "authors": [
             "Phisher98"
         ],
-        "version": 51,
-        "fileHash": "sha256-ccc767209dc79ffbb9b275089ec3256340180d655bc02e3983ed15e9cc869431",
+        "version": 52,
+        "fileHash": "sha256-cfd7b6bc12196add2ef13e2ba120c42e69a0c9c529ba2fd2728796f161b119d1",
         "status": 1,
         "language": "en",
         "name": "MovieBoxPH",
@@ -564,16 +564,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 774,
+        "version": 775,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2574759,
+        "fileSize": 2574609,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-b2a11921de6332dcd39ec3914344ce92d6a7114de87183c47abcc95d09787901",
+        "fileHash": "sha256-697526e8ad58c5e2feeaea44fdabeae65b133ec9d8e2c9db9a9372575d9b899b",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
