@@ -345,10 +345,10 @@
     },
     {
         "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProvider/icon.png",
-        "fileHash": "sha256-98fe0371b8b804d8272a99bf1f27bc0e52674a74b3f86ace6fb438773720e283",
+        "fileHash": "sha256-cac023d3b8152b7dcf71d99963d8b1850290857c2f38f93721b470ff9674d10a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 85925,
+        "fileSize": 88076,
         "status": 1,
         "language": "ta",
         "authors": [
@@ -358,7 +358,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 57,
+        "version": 58,
         "internalName": "MovieBoxProvider",
         "description": "Multi Language Movies and Series Provider",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProvider.cs3",
@@ -366,10 +366,10 @@
     },
     {
         "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/MovieBoxProviderIN/icon.png",
-        "fileHash": "sha256-38c0b0e8e16e0decb1c949f9be68580e19a1577e672d8fcf4db54fe503ad3b32",
+        "fileHash": "sha256-bd902d0eb98121ef56e34bc7e7643d526a8606d7929670ffe7b34e70f8fe697e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 83608,
+        "fileSize": 85808,
         "status": 1,
         "language": "ta",
         "authors": [
@@ -379,7 +379,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 59,
+        "version": 60,
         "internalName": "MovieBoxProviderIN",
         "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderIN.cs3",
