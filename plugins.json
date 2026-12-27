@@ -631,14 +631,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Eclipsia.cs3",
         "status": 1,
-        "version": 25,
+        "version": 26,
         "name": "Eclipsia",
         "internalName": "Eclipsia",
         "authors": [
             "Eclipsia"
         ],
         "description": "Curated collection of Providers",
-        "fileSize": 1157499,
+        "fileSize": 1162961,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -647,19 +647,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Eclipsia/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-cf281a4cbaddf0c19e42e6c37916b0a086fbcff43e8b51fe5b0ac977661b9d89"
+        "fileHash": "sha256-cddbc6a0df399b4332d03ab95b1de2c4880ae130cc2d9d4dedadb39a7790ca64"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaAnime.cs3",
         "status": 1,
-        "version": 18,
+        "version": 19,
         "name": "EclipsiaAnime",
         "internalName": "EclipsiaAnime",
         "authors": [
             "Eclipsia"
         ],
         "description": "AniList & Kitsu Catalog with Anime Providers",
-        "fileSize": 1117764,
+        "fileSize": 1120482,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -671,7 +671,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/EclipsiaAnime/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-ddb9205158ce10051b69b0dcf3ef94632c307bef84a09ab140a6fa138cbaab1b"
+        "fileHash": "sha256-c5ff3e3f54a5911274f07dd83b9be671f38707a409b31dae6b62a93f6611917a"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaBDIX.cs3",
