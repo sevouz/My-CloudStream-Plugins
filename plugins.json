@@ -652,14 +652,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaAnime.cs3",
         "status": 1,
-        "version": 19,
+        "version": 20,
         "name": "EclipsiaAnime",
         "internalName": "EclipsiaAnime",
         "authors": [
             "Eclipsia"
         ],
         "description": "AniList & Kitsu Catalog with Anime Providers",
-        "fileSize": 1120482,
+        "fileSize": 1127315,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -671,7 +671,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/EclipsiaAnime/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-c5ff3e3f54a5911274f07dd83b9be671f38707a409b31dae6b62a93f6611917a"
+        "fileHash": "sha256-b79ac89269766338df11492c8cb5e8341f7b922b53a9e5e8b5d52fe36abefc8d"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaBDIX.cs3",
