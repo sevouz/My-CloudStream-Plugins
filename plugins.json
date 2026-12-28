@@ -631,14 +631,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Eclipsia.cs3",
         "status": 1,
-        "version": 26,
+        "version": 27,
         "name": "Eclipsia",
         "internalName": "Eclipsia",
         "authors": [
             "Eclipsia"
         ],
         "description": "Curated collection of Providers",
-        "fileSize": 1162961,
+        "fileSize": 1163034,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -647,7 +647,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Eclipsia/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-cddbc6a0df399b4332d03ab95b1de2c4880ae130cc2d9d4dedadb39a7790ca64"
+        "fileHash": "sha256-07d3df077bb0695d6cf925caf0fc70257ae659217980c09123a615490d0f5bc7"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaAnime.cs3",
