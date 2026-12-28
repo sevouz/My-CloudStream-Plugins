@@ -608,7 +608,7 @@
         "fileHash": "sha256-822c71edd1aee5b3207f3ced1a6bb8f4c4398d61a97c94afad069eb8416c52c0"
     },
     {
-        "fileHash": "sha256-57f6c4a770dfe69f8266133415e1df7fa2a7b3d4d1cc77393aadf0812147f63d",
+        "fileHash": "sha256-d3f0daeb52ee13ed23507120bc3e50d87576f9e31c5d3be5e4b7699e2e83370f",
         "authors": [
             "Eclipsia"
         ],
@@ -616,9 +616,9 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 13,
+        "version": 14,
         "internalName": "NetMirror",
-        "fileSize": 795708,
+        "fileSize": 795709,
         "status": 1,
         "description": "Netflix, Prime Video, Disney+ & more",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/NetMirror.cs3",
