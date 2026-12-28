@@ -608,7 +608,7 @@
         "fileHash": "sha256-822c71edd1aee5b3207f3ced1a6bb8f4c4398d61a97c94afad069eb8416c52c0"
     },
     {
-        "fileHash": "sha256-4027a515a7b1208961d82fbd2102fcfeabc14e366ca6e21cb131d469e091355f",
+        "fileHash": "sha256-57f6c4a770dfe69f8266133415e1df7fa2a7b3d4d1cc77393aadf0812147f63d",
         "authors": [
             "Eclipsia"
         ],
@@ -616,9 +616,9 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12,
+        "version": 13,
         "internalName": "NetMirror",
-        "fileSize": 795712,
+        "fileSize": 795708,
         "status": 1,
         "description": "Netflix, Prime Video, Disney+ & more",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/NetMirror.cs3",
@@ -652,14 +652,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaAnime.cs3",
         "status": 1,
-        "version": 20,
+        "version": 21,
         "name": "EclipsiaAnime",
         "internalName": "EclipsiaAnime",
         "authors": [
             "Eclipsia"
         ],
         "description": "AniList & Kitsu Catalog with Anime Providers",
-        "fileSize": 1127315,
+        "fileSize": 1127312,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -671,7 +671,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/EclipsiaAnime/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b79ac89269766338df11492c8cb5e8341f7b922b53a9e5e8b5d52fe36abefc8d"
+        "fileHash": "sha256-d4c87c40d958bd4b1832695aca3fad8dbae22c0d7dc49c275733cc187de04715"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaBDIX.cs3",
