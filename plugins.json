@@ -542,14 +542,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/JustPlay.cs3",
         "status": 1,
-        "version": 67,
+        "version": 69,
         "name": "JustPlay",
         "internalName": "JustPlay",
         "authors": [
             "KSHITIJ8473"
         ],
         "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-        "fileSize": 743482,
+        "fileSize": 752351,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -558,7 +558,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-b7df4f6713d454dda602fe7591c4ef080f15d10401b324a079ca885200638770"
+        "fileHash": "sha256-ca3edbd5f85f3bf68cdbedd8cdaeebc5645950978e79003ab19ba58f60fedff2"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
