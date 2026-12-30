@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 76139,
+        "fileSize": 76147,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-90e6b4f1a13567215d18d2620a56215b289afac2b1006c464c64e7f942e8a5f0"
+        "fileHash": "sha256-cce627cb5842006b0444c33bbd3b4a4d0c41704737dd2f780ae8ea65c6c5e554"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
@@ -310,7 +310,7 @@
             "KSHITIJ8473"
         ],
         "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
-        "fileSize": 45059,
+        "fileSize": 45060,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -321,7 +321,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-1ac8002a83a8e651d8a7fdb4b35d0e92f7bd5e6a600ac48c3524622979fac102"
+        "fileHash": "sha256-ab69d0173872f6a679d7591262c6fe288cfacd1e6e66eeb9d0d9915019e18daa"
     },
     {
         "authors": [
@@ -631,14 +631,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Eclipsia.cs3",
         "status": 1,
-        "version": 29,
+        "version": 30,
         "name": "Eclipsia",
         "internalName": "Eclipsia",
         "authors": [
             "Eclipsia"
         ],
         "description": "Curated collection of Providers",
-        "fileSize": 1170891,
+        "fileSize": 1171669,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -647,19 +647,19 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Eclipsia/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-5fb9c5e31cc2ea5eaefb8c71578632583fd3c9e09a36a0a17a238ea0bd3becca"
+        "fileHash": "sha256-648c414385709d586d29f28fcc939e99154a67dc3527b27acfb2fa3e2d78140b"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaAnime.cs3",
         "status": 1,
-        "version": 22,
+        "version": 23,
         "name": "EclipsiaAnime",
         "internalName": "EclipsiaAnime",
         "authors": [
             "Eclipsia"
         ],
         "description": "AniList & Kitsu Catalog with Anime Providers",
-        "fileSize": 1127286,
+        "fileSize": 1131160,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -671,7 +671,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/EclipsiaAnime/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-5cd5602d838095388f027599d35507f122904db0818ec7983667c00f2c3d3661"
+        "fileHash": "sha256-b1e240a21ee730e4c0f11bd0fd23350ebc896943cb82b3befcc29fac4d39f36b"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/EclipsiaBDIX.cs3",
