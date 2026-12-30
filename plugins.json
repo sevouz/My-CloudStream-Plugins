@@ -48,14 +48,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniWaves.cs3",
         "status": 1,
-        "version": 13,
+        "version": 14,
         "name": "AniWaves",
         "internalName": "AniWaves",
         "authors": [
             "raghav"
         ],
         "description": "mostly 720p sub and dub anime",
-        "fileSize": 52799,
+        "fileSize": 52947,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -65,7 +65,7 @@
         ],
         "iconUrl": "https://play-lh.googleusercontent.com/F3jWPSrcSNIACoBThPkbgzWu0ejHPmlCNUTNnfOkDfTTzW027WhzhfmWaT18bYwTT9vM-gGs7bRuU8z6rqqudA",
         "apiVersion": 1,
-        "fileHash": "sha256-459b85f35651db33263e3de6e0dfdc3837538eb2e54e26b9cced43cc59602fed"
+        "fileHash": "sha256-ad0ff1277ad86b09c70723e671fa403250c7b2202a996e284005cbe4dfb701c6"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Anv.cs3",
@@ -81,13 +81,13 @@
             "AnimeMovie",
             "OVA"
         ],
-        "fileHash": "sha256-bf9cbdb81930b73b8393c68f0b8db3579a07fe98edb6aea9cd7f8329aed668ae",
-        "version": 9,
+        "fileHash": "sha256-b893d3f5bb89b98ed5c058fb74a34d2c67a4dc0ac8c143ec7c299e12570507eb",
+        "version": 11,
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Anv/icon.png",
         "status": 1,
         "apiVersion": 1,
         "internalName": "Anv",
-        "fileSize": 51029
+        "fileSize": 51182
     },
     {
         "iconUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/raw/refs/heads/master/Logos/CastleTvProvider/icon.png",
@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 76021,
+        "fileSize": 76140,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-329fe4984aec86b9abb15a20b3980aed0b7d6924808bdaa0f1c653f41362b0cb"
+        "fileHash": "sha256-77878acaaa0d54e4fb72e53b6b9b98aad272b55875bf5a857b4dcf0924b024d4"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
@@ -310,7 +310,7 @@
             "KSHITIJ8473"
         ],
         "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
-        "fileSize": 44931,
+        "fileSize": 45049,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -321,7 +321,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-7897224afc24b1851e255d21335acb683455344257b5b2ccb7df0772738c6789"
+        "fileHash": "sha256-88ab61b0bb81702fac7c9dd15cf03bd9b5eb1b7573b4d8160a0ad6e996b7b553"
     },
     {
         "authors": [
@@ -445,24 +445,24 @@
             "Anime",
             "AnimeMovie"
         ],
-        "fileHash": "sha256-3661fdf7c450f1e939f924251c9bf10b225a38a5cba4e412d7bc9c7190698bab",
-        "version": 9,
+        "fileHash": "sha256-469b0df926673f5b651cdd3be18b80e249ef12d96e0ba4841770cdb9205a6f0f",
+        "version": 10,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 59176,
+        "fileSize": 59272,
         "name": "Movy",
         "internalName": "Movy"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Multimovies.cs3",
         "status": 1,
-        "version": 17,
+        "version": 18,
         "name": "Multimovies",
         "internalName": "Multimovies",
         "authors": [
             "raghav,phisher,csksy"
         ],
         "description": "Multimovies - Movies, TV Shows & Anime",
-        "fileSize": 147637,
+        "fileSize": 147715,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -472,7 +472,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Multimovies/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-e2e0b938f64f13809b2be431efddf7346391762b64c3dada46bb42cc39d1d4bc"
+        "fileHash": "sha256-552bd4f7b3a0a2429faf66950403c7bc36878170dccda2d249d50362c516b9b3"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MultiMoviesProvider.cs3",
@@ -499,14 +499,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Play4u.cs3",
         "status": 1,
-        "version": 3,
+        "version": 4,
         "name": "Play4u",
         "internalName": "Play4u",
         "authors": [
             "KSHITIJ8473"
         ],
         "description": "Play4u - Movies and series with multi-language audio and quality options",
-        "fileSize": 57489,
+        "fileSize": 57602,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -515,7 +515,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=play4u.org&sz=64",
         "apiVersion": 1,
-        "fileHash": "sha256-08d219cc57a22b088049e5efc6622ec02def0e0c098ea1a84c3291b7c479ceac"
+        "fileHash": "sha256-74ec6a3d45e525f57b128b8fff6e08443e961fe857825043ff34b4c4c754a030"
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/Reanime/icon.ico",
@@ -542,14 +542,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/JustPlay.cs3",
         "status": 1,
-        "version": 70,
+        "version": 71,
         "name": "JustPlay",
         "internalName": "JustPlay",
         "authors": [
             "KSHITIJ8473"
         ],
         "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-        "fileSize": 752270,
+        "fileSize": 752459,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -558,7 +558,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-0c4684a72a7c56ded5042c166b785df5849fdcebf58614aa7227859ce3117fac"
+        "fileHash": "sha256-d26b6162124d01ccb238045e05426e87e147835f41513da23d9ca2beb7d442dc"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
@@ -589,14 +589,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/VegaMovies.cs3",
         "status": 1,
-        "version": 12,
+        "version": 13,
         "name": "VegaMovies",
         "internalName": "VegaMovies",
         "authors": [
             "KSHITIJ8473"
         ],
         "description": "Movies and series from Vegamovies and Rogmovies in one place",
-        "fileSize": 75860,
+        "fileSize": 75999,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -605,7 +605,7 @@
         ],
         "iconUrl": "https://play-lh.googleusercontent.com/rU_X9wYHWc1V4OeSodaIhDRJF3cf7VNtc9zRcpP9Y2vHgAOttPcDqnbChe_Nx7M7KDt1oJ4hva6WXGjnPurQcuc",
         "apiVersion": 1,
-        "fileHash": "sha256-cc9390fa5380329e24e36afc86d89cceda5f13f2e2c549c4434d9e16bcf93aa5"
+        "fileHash": "sha256-c45df46b0571ada4d02224e846aec63c565805fbcfa1a00b4a62735b288515f1"
     },
     {
         "fileHash": "sha256-d3f0daeb52ee13ed23507120bc3e50d87576f9e31c5d3be5e4b7699e2e83370f",
