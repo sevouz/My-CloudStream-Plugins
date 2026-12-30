@@ -24,14 +24,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniVortex.cs3",
         "status": 1,
-        "version": 22,
+        "version": 23,
         "name": "AniVortex",
         "internalName": "AniVortex",
         "authors": [
             "Phisher98"
         ],
         "description": "AniVortex \u2014 Anime, movies & TV series streaming",
-        "fileSize": 339280,
+        "fileSize": 364689,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -43,7 +43,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/AniVortex/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-d3642f312b75e8a108c92000fe79e9396ed9de2e1ac0e01b15aa965380eb2b6b"
+        "fileHash": "sha256-0d6eaaf876885e7557605e55679f13bf1e4cfa725f96688bb8911f765c24537b"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniWaves.cs3",
