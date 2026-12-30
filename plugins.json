@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 76147,
+        "fileSize": 76145,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-cce627cb5842006b0444c33bbd3b4a4d0c41704737dd2f780ae8ea65c6c5e554"
+        "fileHash": "sha256-5af9a15bae3dc3472db6a7ec422e72fe66fe8f229473c170801049f54f513e7d"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
@@ -310,7 +310,7 @@
             "KSHITIJ8473"
         ],
         "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
-        "fileSize": 45060,
+        "fileSize": 45051,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -321,7 +321,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-ab69d0173872f6a679d7591262c6fe288cfacd1e6e66eeb9d0d9915019e18daa"
+        "fileHash": "sha256-9ec8d69ef56dc6f246c1c44f07e55ba2809cc8d41b81cb322a9d964b9adaf564"
     },
     {
         "authors": [
@@ -445,10 +445,10 @@
             "Anime",
             "AnimeMovie"
         ],
-        "fileHash": "sha256-469b0df926673f5b651cdd3be18b80e249ef12d96e0ba4841770cdb9205a6f0f",
-        "version": 10,
+        "fileHash": "sha256-c2b110b1033f289adee2a99f407ec8676dbf3ebb3f3ddd8118c252ad8f1bbb31",
+        "version": 11,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 59272,
+        "fileSize": 59724,
         "name": "Movy",
         "internalName": "Movy"
     },
@@ -542,14 +542,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/JustPlay.cs3",
         "status": 1,
-        "version": 71,
+        "version": 72,
         "name": "JustPlay",
         "internalName": "JustPlay",
         "authors": [
             "KSHITIJ8473"
         ],
         "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-        "fileSize": 752459,
+        "fileSize": 752938,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -558,7 +558,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-d26b6162124d01ccb238045e05426e87e147835f41513da23d9ca2beb7d442dc"
+        "fileHash": "sha256-28dc636ea8e72d080df50a3e1d11c9848a9be4b769122059411ce61b8c8dc12c"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
