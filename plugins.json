@@ -240,13 +240,13 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4u.cs3",
         "status": 1,
-        "version": 69,
+        "version": 70,
         "name": "HDhub4u",
         "internalName": "HDhub4u",
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 315340,
+        "fileSize": 319537,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -256,7 +256,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/HDHUB.png",
         "apiVersion": 1,
-        "fileHash": "sha256-28e9c739571659fb4f6b30e796713619e2ef5c886e4af738804610697be8b3a6"
+        "fileHash": "sha256-efdbcd9ffb89dd5156d8615909a76d05e14db3de3facc3dbf17ad6888a45bf66"
     },
     {
         "apiVersion": 1,
@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 76139,
+        "fileSize": 76147,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-dcdfaac65af42c366120d42604ef888309c39b2481fd7bde8dc26a1f2abd8d5e"
+        "fileHash": "sha256-f7295ed03f214fa2dcb9998f2a912b24541322aa22df51dc1285216ad377d50a"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
@@ -310,7 +310,7 @@
             "KSHITIJ8473"
         ],
         "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
-        "fileSize": 45056,
+        "fileSize": 45049,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -321,7 +321,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-465bd63b871a067f0043581333a269c90b205a77fee36d640ca50d6525ea7c60"
+        "fileHash": "sha256-bc83e4fe5d68cd2127c0c9682717ce1f16226084a0631cfeb7b68bce930168d7"
     },
     {
         "authors": [
@@ -564,16 +564,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 784,
+        "version": 785,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2712903,
+        "fileSize": 2718119,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-36c76017ee71d805b92a1562d1b425d0926c1a754e3e83da3ad407b6a2ad15fb",
+        "fileHash": "sha256-2d38c6a0de6506270da214e18e44ee5bf47a6f7d41f10071fc68a95416bc4e1b",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
