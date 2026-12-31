@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 76142,
+        "fileSize": 76139,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-9237406632e9dbbbca9cc1168499928b3a3e467a805b8a0677b41f1a3b0af6f9"
+        "fileHash": "sha256-dcdfaac65af42c366120d42604ef888309c39b2481fd7bde8dc26a1f2abd8d5e"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
@@ -310,7 +310,7 @@
             "KSHITIJ8473"
         ],
         "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
-        "fileSize": 45049,
+        "fileSize": 45056,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -321,7 +321,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-d701533f8ed97afb81275a97a6443d8727b0c817072ff86ff117491a25a2ae9e"
+        "fileHash": "sha256-465bd63b871a067f0043581333a269c90b205a77fee36d640ca50d6525ea7c60"
     },
     {
         "authors": [
@@ -394,12 +394,12 @@
         "internalName": "MovieBoxProviderPH",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderPH.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 460396,
+        "fileSize": 469253,
         "authors": [
             "Phisher98"
         ],
-        "version": 55,
-        "fileHash": "sha256-75e20b21ec79bc6fea7aede3c212b392fd9ef3e2d10f1cb0ea1864621e2dbfb7",
+        "version": 56,
+        "fileHash": "sha256-cedc728299ea8aba2222c35b2f75fa5db58de605cb3eeb6f3a5c5f0ccb4846ab",
         "status": 1,
         "language": "en",
         "name": "MovieBoxPH",
@@ -564,16 +564,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 783,
+        "version": 784,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2689653,
+        "fileSize": 2712903,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-5000ebe76255db1ab6afb79c41df1ab583de2a930b448061dd1dd2a0e5e8532c",
+        "fileHash": "sha256-36c76017ee71d805b92a1562d1b425d0926c1a754e3e83da3ad407b6a2ad15fb",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
