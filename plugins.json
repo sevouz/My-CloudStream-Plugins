@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 76145,
+        "fileSize": 76142,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-9a2c4ba0e423fce9ca350158e5ebea38a743ad5eb25df6a605c30a3bb7f4c78c"
+        "fileHash": "sha256-4b15892ac282d838dd68c9ddcd15f42731352c5ee5445fce85280f8c8274bdb6"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
@@ -321,7 +321,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b4ba7f9133dc07b75b7cb5075af58ca01b511e4a268655dec061950173870609"
+        "fileHash": "sha256-3c40ba5b5e85c3dbb39b3bc41e254290caec87e4971fe64b7d73690f499b4d3a"
     },
     {
         "authors": [
@@ -564,16 +564,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 781,
+        "version": 782,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2683464,
+        "fileSize": 2686523,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-092642001db5875fc5b86571b448e4f12153c8849ee89de5d9b88336c633d43d",
+        "fileHash": "sha256-96334a58a024c2c8ec2b4d658bf372c77724648396a56129a0b38b10fb4e76f9",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
