@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 76142,
+        "fileSize": 76141,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-4be447a0b2c1d349f13fece47587215b492fc50e67d7a667b2dccfb51b3211c8"
+        "fileHash": "sha256-1a1af3b7e3034f2c0710eff1fd11a36c1d9b513eb181b492dd1f93b9f59c81b7"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
@@ -310,7 +310,7 @@
             "KSHITIJ8473"
         ],
         "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
-        "fileSize": 45054,
+        "fileSize": 45062,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -321,7 +321,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-af17d8e5e09c480c8bbcd70f2c4996525efe44a9a6815a22069cf322b6de527d"
+        "fileHash": "sha256-ea8ff4eb3d6a554583e40d854f22cfd61165f02a5645a3fabb0dc981c2e77a8e"
     },
     {
         "authors": [
