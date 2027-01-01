@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 76148,
+        "fileSize": 76142,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-d13a78363da8449cd31f69522cae04411a5986e05fff64b242faeaf082d7886f"
+        "fileHash": "sha256-462e26c762bf15eca6050e35f9caef2cc8eb284c4c24729aa7d724741d72c500"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
@@ -321,7 +321,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-677b9d5d3e59ce928f4731e8dd91cea070ed68401dfb4e3e73918b64aab34326"
+        "fileHash": "sha256-7fd4515ed98233c69088ac2c95e12d36f56b03e3c93f044893a69aec74387526"
     },
     {
         "authors": [
