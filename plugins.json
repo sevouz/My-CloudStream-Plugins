@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 76140,
+        "fileSize": 76148,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-f97a64d2ab7ef405d29f78416fe1e77504876330b990f307df59d6758374c79e"
+        "fileHash": "sha256-d13a78363da8449cd31f69522cae04411a5986e05fff64b242faeaf082d7886f"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
@@ -321,7 +321,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-47676be432a83ad765dc6d2f550f19a9fac8e7d3f10c852adba32f11afd82e45"
+        "fileHash": "sha256-677b9d5d3e59ce928f4731e8dd91cea070ed68401dfb4e3e73918b64aab34326"
     },
     {
         "authors": [
@@ -542,14 +542,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/JustPlay.cs3",
         "status": 1,
-        "version": 72,
+        "version": 75,
         "name": "JustPlay",
         "internalName": "JustPlay",
         "authors": [
             "KSHITIJ8473"
         ],
         "description": "Movies, series and live sports from multiple sources all in one collection of best sources with stream and download support ",
-        "fileSize": 752938,
+        "fileSize": 791178,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "en",
         "tvTypes": [
@@ -558,7 +558,7 @@
         ],
         "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknDTJSN2AhrHzfxF75gr9-qG4x-JzwHRnvPDjZP2aa-93KRaXPF1_ZQdm&s=10",
         "apiVersion": 1,
-        "fileHash": "sha256-28dc636ea8e72d080df50a3e1d11c9848a9be4b769122059411ce61b8c8dc12c"
+        "fileHash": "sha256-704c829fb1569948b9fde9df94b5694b1198cae5e0ed0e13a6bb9b4f6da8e98f"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
