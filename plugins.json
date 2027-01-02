@@ -24,14 +24,14 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniVortex.cs3",
         "status": 1,
-        "version": 23,
+        "version": 24,
         "name": "AniVortex",
         "internalName": "AniVortex",
         "authors": [
             "Phisher98"
         ],
         "description": "AniVortex \u2014 Anime, movies & TV series streaming",
-        "fileSize": 364689,
+        "fileSize": 354491,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -43,7 +43,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/AniVortex/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-0d6eaaf876885e7557605e55679f13bf1e4cfa725f96688bb8911f765c24537b"
+        "fileHash": "sha256-5006b820d757fc92de32e132847f34c96aa71e5cc82b3453612afdd51f37cb33"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/AniWaves.cs3",
@@ -240,13 +240,13 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4u.cs3",
         "status": 1,
-        "version": 71,
+        "version": 72,
         "name": "HDhub4u",
         "internalName": "HDhub4u",
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 313626,
+        "fileSize": 309225,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -256,7 +256,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/HDHUB.png",
         "apiVersion": 1,
-        "fileHash": "sha256-a5d0ec50c2b0dc635c6d918e1d44aabad10803e363b867554868e3ee1bd60f31"
+        "fileHash": "sha256-01414949b96d7341ef2830c09bf57e0e91fa0d188dce3ffc3e879f0b5a77df7d"
     },
     {
         "apiVersion": 1,
@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 76139,
+        "fileSize": 76140,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-03c60400aa2b5671a7872275100117cbeba6448db1c0ec7de56180b2039d7969"
+        "fileHash": "sha256-401d55d92f359f32342f93a30a823ed92210a22454ff04c9ed4bc3bb47fa40de"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
@@ -310,7 +310,7 @@
             "KSHITIJ8473"
         ],
         "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
-        "fileSize": 45054,
+        "fileSize": 45051,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -321,7 +321,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-542085b309f86b3d46690c849c18565b17bba94196e7962cf3e5e4436c0a0253"
+        "fileHash": "sha256-977e465814ce61b553b894efc5cda574830f9e73ebedd734e7ee148b4c5ddd42"
     },
     {
         "authors": [
@@ -394,12 +394,12 @@
         "internalName": "MovieBoxProviderPH",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderPH.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 462998,
+        "fileSize": 458741,
         "authors": [
             "Phisher98"
         ],
-        "version": 57,
-        "fileHash": "sha256-065de4fae62442be458d6591380c5ef20bb0c695318b24e8de1263c246703bec",
+        "version": 58,
+        "fileHash": "sha256-f8bb9cc21bbd28adaa2140d46b63e0e9c7df6fc037c1b5bd1d71af8e399b8ad6",
         "status": 1,
         "language": "en",
         "name": "MovieBoxPH",
