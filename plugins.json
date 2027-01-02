@@ -240,13 +240,13 @@
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HDhub4u.cs3",
         "status": 1,
-        "version": 70,
+        "version": 71,
         "name": "HDhub4u",
         "internalName": "HDhub4u",
         "authors": [
             "Phisher98"
         ],
-        "fileSize": 319537,
+        "fileSize": 313626,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -256,7 +256,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/HDHUB.png",
         "apiVersion": 1,
-        "fileHash": "sha256-efdbcd9ffb89dd5156d8615909a76d05e14db3de3facc3dbf17ad6888a45bf66"
+        "fileHash": "sha256-a5d0ec50c2b0dc635c6d918e1d44aabad10803e363b867554868e3ee1bd60f31"
     },
     {
         "apiVersion": 1,
@@ -289,7 +289,7 @@
             "KSHITIJ8473"
         ],
         "description": "movies and series in hindi and english",
-        "fileSize": 76141,
+        "fileSize": 76139,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -298,7 +298,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HDhub4uR/icon.webp",
         "apiVersion": 1,
-        "fileHash": "sha256-7b2c6990c8cf87c23455effae41e0c1f6f43a843dec15ae007a0aca793fa601c"
+        "fileHash": "sha256-03c60400aa2b5671a7872275100117cbeba6448db1c0ec7de56180b2039d7969"
     },
     {
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/HiCine.cs3",
@@ -310,7 +310,7 @@
             "KSHITIJ8473"
         ],
         "description": "HiCine - Bollywood and Hollywood movies, web series, anime and TV shows in dual audio.",
-        "fileSize": 45049,
+        "fileSize": 45054,
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "language": "hi",
         "tvTypes": [
@@ -321,7 +321,7 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/Logos/HiCine/icon.png",
         "apiVersion": 1,
-        "fileHash": "sha256-b3ecd772fb58eac08adf6fdb30dc2d849ae597341dad113712488db1cbcb5455"
+        "fileHash": "sha256-542085b309f86b3d46690c849c18565b17bba94196e7962cf3e5e4436c0a0253"
     },
     {
         "authors": [
@@ -394,12 +394,12 @@
         "internalName": "MovieBoxProviderPH",
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/MovieBoxProviderPH.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
-        "fileSize": 469253,
+        "fileSize": 462998,
         "authors": [
             "Phisher98"
         ],
-        "version": 56,
-        "fileHash": "sha256-cedc728299ea8aba2222c35b2f75fa5db58de605cb3eeb6f3a5c5f0ccb4846ab",
+        "version": 57,
+        "fileHash": "sha256-065de4fae62442be458d6591380c5ef20bb0c695318b24e8de1263c246703bec",
         "status": 1,
         "language": "en",
         "name": "MovieBoxPH",
@@ -564,16 +564,16 @@
         "url": "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/StreamPlay.cs3",
         "repositoryUrl": "https://github.com/sevouz/My-CloudStream-Plugins",
         "status": 1,
-        "version": 786,
+        "version": 789,
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-        "fileSize": 2717837,
+        "fileSize": 2723768,
         "language": "en",
         "authors": [
             "Phisher98",
             "Hexated"
         ],
         "description": "#1 best extention based on MultiAPI",
-        "fileHash": "sha256-a00398b18ffe3941b282bd94e2a02197c96e2f3607300c16bc0eb123db5b441b",
+        "fileHash": "sha256-471dd36015129c90f5c0ea2d8252bd59ed2b7b494dd503c4bd041550510cebb2",
         "internalName": "StreamPlay",
         "name": "StreamPlay",
         "tvTypes": [
